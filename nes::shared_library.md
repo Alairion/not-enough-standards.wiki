@@ -8,7 +8,7 @@ class shared_library;
 
 ## Description
 
-`nes::shared_library` represents a shared library object. It is a wrapper around system-specific function used to load binaries and get addresses of function contained within it. 
+`nes::shared_library` represents a shared library object. It is a wrapper around system-specific function used to load binaries and get addresses of function contained within them. 
 
 `nes::shared_library` can load other binaries, such as shared libraries, and also the calling binary. Once loaded, you can use the `load` function to get addresses of functions you need.
 
