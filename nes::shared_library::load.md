@@ -29,6 +29,11 @@ Name | Description
 1. Return a function pointer, of type `Func`, on the requested function, on if it can be found. Otherwise, return `nullptr`.
 2. Return a function pointer, of type `Func*`, on the requested function, on if it can be found. Otherwise, return `nullptr`.
 
+## Complexity
+
+1. Constant.
+2. Constant.
+
 ## Exceptions
 
 1. Does not throw
