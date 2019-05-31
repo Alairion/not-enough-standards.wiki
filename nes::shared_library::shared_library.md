@@ -29,6 +29,7 @@ Name | Description
 1. Does not throw
 2. Throw a `std::runtime_error` if the calling binary can not be loaded as a shared library
 3. Throw a `std::runtime_error` if the file can not be found or is not a valid binary file
+5. Does not throw
 
 ## Implementation details
 
