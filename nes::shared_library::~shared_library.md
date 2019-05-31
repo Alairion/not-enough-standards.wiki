@@ -14,7 +14,7 @@ None.
 
 ## Exceptions
 
-This function does not throw.
+1. Does not throw.
 
 ## Implementation details
 
