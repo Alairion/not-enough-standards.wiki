@@ -50,7 +50,7 @@ public:
 
 `nes::load_current` is a disambiguation tag of type `nes::load_current_t` that can be passed to [`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library) constructor to load current binary as a shared library.
 
-### [`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library)
+### [nes::shared_library](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library)
 
 [`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library) is the main class of this header. It represents a shared library object. A shared library is loaded using its path. 
 
