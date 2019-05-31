@@ -22,9 +22,9 @@ Type | Description
 
 Function | Description
 ---------|------------
-[`shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library::shared_library) | Construct the shared library object
-[`~shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library::~shared_library) | Destruct the shared library object
-[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library::operator=) | Move the shared library object
+[`shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library::shared_library) | Constructs the shared library object
+[`~shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library::~shared_library) | Destroys the shared library object
+[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library::operator=) | Assigns a new handle to the shared library object
 [`load`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library::load) | Returns a pointer to a function within the shared library
 [`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library::native_handle) | Returns the underlying, implementation-defined, representation of a shared library
 
