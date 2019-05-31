@@ -1,6 +1,6 @@
 # nes::shared_library
 
-Defined in header [<nes/shared_library.hpp>](https://github.com/Alairion/not-enough-standards/wiki/Shared-Library)
+Defined in header [<nes/shared_library.hpp>](https://github.com/Alairion/not-enough-standards/wiki/shared_library.hpp)
 
 ```cpp
 class shared_library;
