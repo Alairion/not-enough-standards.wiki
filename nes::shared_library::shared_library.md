@@ -10,7 +10,7 @@
 (5) shared_library(shared_library&& other) noexcept;
 ```
 
-1. Construct an empty shared library. A default constructed shared library does not represent any object. You must not call `load` on it.  
+1. Construct an empty shared library. A default constructed shared library does not represent any object. You must not call [`load`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library::load) on it.  
 2. Construct a shared library that represents the calling binary. It allows you to dynamically access functions within you executable or your shared library using a literal identifier.  
 For executable files, you will probably need to change some linker setting in order to export functions' symbols correctly.
 3. Construct a shared library that represents the specified binary.
