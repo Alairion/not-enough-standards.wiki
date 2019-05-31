@@ -4,6 +4,11 @@ Welcome on Not Enough Standards' Wiki!
 
 Here, you will find the documentation of the library, and also some examples.
 
+**The Wiki is still a work in progress  
+The following pages are finished:
+[`shared_library.hpp`](https://github.com/Alairion/not-enough-standards/wiki/shared_library.hpp)
+**
+
 The documentation is organized by file. Each file of the library is a complete set of features. The library is actually composed of the following files:
 
 Header | Features
