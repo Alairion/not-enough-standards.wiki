@@ -6,18 +6,23 @@
 (1) constexpr shared_library() = default;
 (2) explicit shared_library(load_current_t);
 (3) explicit shared_library(const std::string& path);
+(4) shared_library(const shared_library&) = delete;
+(5) shared_library(shared_library&& other) noexcept;
 ```
 
 1. Construct an empty shared library. A default constructed shared library does not represent any object. You must not call `load` on it.  
 2. Construct a shared library that represents the calling binary. It allows you to dynamically access functions within you executable or your shared library using a literal identifier.  
 For executable files, you will probably need to change some linker setting in order to export functions' symbols correctly.
 3. Construct a shared library that represents the specified binary.
+4. Deleted copy-constructor.
+5. Move constructor. Initialize the new shared library with the content `other`. After this call, `other` does no longer represents a valid binary.
 
 ## Parameters
 
 Name | Description
 -----|-------------
 `path` | An UTF-8 encoded string that represents the relative or absolute path where the binary file is located
+`other` | An instance of `nes::shared_library`
 
 ## Exceptions
 
