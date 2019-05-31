@@ -17,6 +17,8 @@ For executable files, you will probably need to change some linker setting in or
 4. Deleted copy-constructor.
 5. Move constructor. Initialize the new shared library with the content `other`. After this call, `other` does no longer represents a valid binary.
 
+`path` must not be an empty string.
+
 ## Parameters
 
 Name | Description
