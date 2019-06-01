@@ -4,15 +4,15 @@ Not Enough Standards' shared libraries utilities are defined in header <nes/shar
 
 ## Description
 
-Shared libraries sometimes need to be loaded dynamically, e.g. Vulkan loader or Windows' kernel functions. To do this, you have to use system specific C-functions. But it is a redundant feature, most system only provide two functions, one to load a shared library object (.so, .dll, ...) and one to resolve symbols within it. [`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library) provide this two functions, plus a way to load current binary as a shared library.
+Shared libraries sometimes need to be loaded dynamically, e.g. Vulkan loader or Windows' kernel functions. To do this, you have to use system specific C-functions. But it is a redundant feature, most system only provide two functions, one to load a shared library object (.so, .dll, ...) and one to resolve symbols within it. [`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes-shared_library) provide this two functions, plus a way to load current binary as a shared library.
 
-### [nes::load_current_t](https://github.com/Alairion/not-enough-standards/wiki/nes::load_current_t)
+### [nes::load_current_t](https://github.com/Alairion/not-enough-standards/wiki/nes-load_current_t)
 
-[`nes::load_current`](https://github.com/Alairion/not-enough-standards/wiki/nes::load_current_t#constants) is a disambiguation tag of type [`nes::load_current_t`](https://github.com/Alairion/not-enough-standards/wiki/nes::load_current_t) that can be passed to [`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library) constructor to load current binary as a shared library.
+[`nes::load_current`](https://github.com/Alairion/not-enough-standards/wiki/nes-load_current_t#constants) is a disambiguation tag of type [`nes::load_current_t`](https://github.com/Alairion/not-enough-standards/wiki/nes-load_current_t) that can be passed to [`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes-shared_library) constructor to load current binary as a shared library.
 
-### [nes::shared_library](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library)
+### [nes::shared_library](https://github.com/Alairion/not-enough-standards/wiki/nes-shared_library)
 
-[`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes::shared_library) is the main class of this header. It represents a shared library object. A shared library is loaded using its path. 
+[`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/nes-shared_library) is the main class of this header. It represents a shared library object. A shared library is loaded using its path. 
 
 
 ## Synopsis
