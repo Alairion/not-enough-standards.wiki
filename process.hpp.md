@@ -8,7 +8,7 @@ This header contains everything you need in order to create and manage child pro
 The class `nes::process` is used to create child processes.  
 The namespace `nes::this_process` is used to get informations or modify the current process.
 
-### [nes::process](https://github.com/Alairion/not-enough-standards/wiki/nes-process)
+### [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)
 
 `nes::process` is the main class of this header. On construction, this class create a child process that can be detached, waited or killed. The behaviour and interface of this class is similar to `std::thread`, so if you are used to use `std::thread` you won't get any trouble using `nes::process`.
 
