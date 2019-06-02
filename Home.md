@@ -4,7 +4,7 @@ Welcome on Not Enough Standards' Wiki!
 
 Here, you will find the documentation of the library, and also some examples.
 
-**The Wiki is still a work in progress**, and there are probably a lot of grammatical error or typos.
+**The Wiki is still a work in progress**, and there are probably a lot of grammatical error and typos.
 
 The documentation is organized by file. Each file of the library is a complete set of features. The library is actually composed of the following files:
 
