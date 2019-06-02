@@ -52,7 +52,7 @@ public:
 
     basic_pipe_streambuf(const std::string& name, std::ios_base::openmode mode);
 
-    ~basic_pipe_streambuf();
+    virtual ~basic_pipe_streambuf();
 
     basic_pipe_streambuf(const basic_pipe_streambuf&) = delete;
     basic_pipe_streambuf& operator=(const basic_pipe_streambuf&) = delete;
@@ -90,7 +90,7 @@ public:
 
     basic_pipe_istream(const std::string& name, std::ios_base::openmode mode = std::ios_base::in);
 
-    ~basic_pipe_istream() = default;
+    virtual ~basic_pipe_istream() = default;
     
     basic_pipe_istream(const basic_pipe_istream&) = delete;
     basic_pipe_istream& operator=(const basic_pipe_istream&) = delete;
@@ -120,7 +120,7 @@ public:
 
     basic_pipe_ostream(const std::string& name, std::ios_base::openmode mode = std::ios_base::out);
 
-    ~basic_pipe_ostream() = default;
+    virtual ~basic_pipe_ostream() = default;
     
     basic_pipe_ostream(const basic_pipe_ostream&) = delete;
     basic_pipe_ostream& operator=(const basic_pipe_ostream&) = delete;
