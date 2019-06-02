@@ -18,11 +18,11 @@ When an end of a pipe is closed, and the other end is blocked in an operation, t
 
 ### [nes::basic_pipe_istream](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp)
 
-`nes::basic_pipe_istream` is a `std::basic_istream` that represents the reader side of a pipe. It can open the read end of a named pipe. 
+`nes::basic_pipe_istream` is a `std::basic_istream` that represents the read end of a pipe. It can open the read end of a named pipe. 
 
 ### [nes::basic_pipe_ostream](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp)
 
-`nes::basic_pipe_istream` is a `std::basic_ostream` that represents the writer side of a pipe. It can open the write end of a named pipe. 
+`nes::basic_pipe_istream` is a `std::basic_ostream` that represents the write end of a pipe. It can open the write end of a named pipe. 
 
 ### [nes::make_anonymous_pipe()](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp)
 
