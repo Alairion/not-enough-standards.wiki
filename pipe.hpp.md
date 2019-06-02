@@ -4,9 +4,7 @@ Not Enough Standards' pipes utilities are defined in header <nes/pipe.hpp>
 
 ## Description
 
-A pipe is a data stream between a reader and a writer. Named pipes are useful for inter-process communication, as they are accessible through their names.
-
-Unlike sockets, pipe are raw byte data streams that don't use any protocol. 
+A pipe is a raw byte stream between a reader and a writer. Named pipes are useful for inter-process communication, as they are accessible through their names.
 
 Operations on pipes are blocking: when you try to read some bytes from a pipe, the calling thread is blocked until some data is available. And on the other side, write operations are also blocking, but not in every cases: on many systems, pipes have a buffer for write operations, so, they return immediately even is the reader is not waiting for data. You must be careful when using multiple pipes, and even more if you use multiple pipes in order to do bidirectional communication, because it can easily turn into deadlocks.  
 
