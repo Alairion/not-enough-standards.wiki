@@ -9,9 +9,13 @@ Shared memory is the lowest level of inter-process communication: a read or writ
 
 As any type of memory, shared memory access must be synchronized if multiple process can read and write at the same time, in order to prevent memory corruptions.
 
-On mapping, you may ask the system to mark the mapped part as read-only segment for your process. It is a good practice if you don't need to write on this segment. A write operation will be cancelled if done on a read-only segment, and your process will receive an access violation error (segmentation fault). This is useful to prevent from corruption of a memory segment that is not yours.
+On mapping or opening, you may ask the system to mark the mapped part as read-only segment for your process. It is a good practice if you don't need to write on this segment. A write operation on a read-only segment will be cancelled and your process will receive an access violation error (segmentation fault). This is useful to prevent from corruption of a memory segment that is not yours.
 
-### [type](https://github.com/Alairion/not-enough-standards/wiki/)
+### [nes::shared_memory_option](https://github.com/Alairion/not-enough-standards/wiki/shared_memory.hpp)
+
+
+
+### [nes::shared_memory](https://github.com/Alairion/not-enough-standards/wiki/shared_memory.hpp)
 
 
 
