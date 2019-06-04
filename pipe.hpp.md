@@ -152,6 +152,12 @@ The main thread is the writer, the other is the reader.
 In this example, the pipe is used both as a binary and a text stream.
 
 ```cpp
+#include <iostream>
+#include <thread>
+#include <string>
+
+#include <nes/pipe.hpp>
+
 //Fixed size enum used to know the type of a block of data
 enum class data_type : std::uint32_t
 {
