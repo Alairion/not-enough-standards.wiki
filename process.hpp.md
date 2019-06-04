@@ -126,6 +126,7 @@ Here is an example in which we create a child process.
 
 ```cpp
 #include <iostream>
+
 #include <nes/process.hpp>
 
 int main()
@@ -153,6 +154,7 @@ int main()
 
 ```cpp
 #include <iostream>
+
 #include <nes/process.hpp>
 
 int main(int argc, char** argv)
