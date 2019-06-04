@@ -106,6 +106,11 @@ Here is an example in which we share a variable between two processes.
 ### main.cpp
 
 ```cpp
+#include <iostream>
+
+#include <nes/shared_memory>
+#include <nes/process.hpp>
+
 int main()
 {
     //Create a new shared memory object which size is 8 octets
@@ -124,7 +129,7 @@ int main()
     if(other.joinable())
         other.join();
 
-    //Read the value after child execution
+    //Read value after child execution
     std::cout << "The value in shared memory is: " << *value << std::endl;
 }
 ```
@@ -132,6 +137,10 @@ int main()
 ### other.cpp
 
 ```cpp
+#include <iostream>
+
+#include <nes/shared_memory>
+
 int main()
 {
     //Open the shared memory object. nes::shared_memory_option::constant prevent from read-write mapping
