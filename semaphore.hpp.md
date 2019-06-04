@@ -8,7 +8,7 @@ Not Enough Standards' semaphores are defined in header <nes/semaphore.hpp>
 
 ### [nes::semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore.hpp)
 
-`nes::semaphore` is the default semaphore implementation. A resource of `nes::semaphore` can be acquired or release. You can also try to acquire a resource, in order to prevent the calling thread from waiting is no resource is available.
+`nes::semaphore` is the default semaphore implementation. A resource of `nes::semaphore` can be acquired or release. You can also try to acquire a resource, in order to prevent the calling thread from waiting if no resource is available.
 
 ### [nes::timed_semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore.hpp)
 
