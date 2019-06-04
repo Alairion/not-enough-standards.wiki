@@ -98,8 +98,61 @@ public:
 
 ## Example
 
-Here is an example in which we
+Here is an example in which we share a variable between two processes.
+`main.cpp` is the main file of the parent process.
+`other.cpp` is the main file of the child process.
+`Output` is the standard output of the parent process.
+
+### main.cpp
 
 ```cpp
+int main()
+{
+    //Create a new shared memory object which size is 8 octets
+    nes::shared_memory memory{"nes_example_shared_memory", sizeof(std::uint64_t)};
+    //Map 8 octets starting at offset 0
+    //nes::unique_map_t is a std::unique_ptr with a special deleter
+    nes::unique_map_t<std::uint64_t> value{memory.map<std::uint64_t>(0)};
+    //Use the map as any kind of pointer
+    *value = 42;
 
+    //Create the other process
+    nes::process other{other_path, nes::process_options::grab_stdout};
+    //Read the entire standard output of the child process. (nes::process_options::grab_stdout must be specified on process creation)
+    std::cout << other.stdout_stream().rdbuf() << std::endl;
+
+    if(other.joinable())
+        other.join();
+
+    //Read the value after child execution
+    std::cout << "The value in shared memory is: " << *value << std::endl;
+}
+```
+
+### other.cpp
+
+```cpp
+int main()
+{
+    //Open the shared memory object. nes::shared_memory_option::constant prevent from read-write mapping
+    nes::shared_memory memory{"nes_example_shared_memory", nes::shared_memory_option::constant};
+    //Read the value written by the parent process
+    std::cout << "Value in shared memory is: " << *memory.map<const std::uint64_t>(0) << std::endl;
+    
+    std::cout << "Modifying value in shared memory to 2^24..." << std::endl;
+    
+    //Reopen the shared memory object with read-write access
+    nes::shared_memory new_memory{"nes_example_shared_memory"};
+    //Change the value of the variable
+    *new_memory.map<std::uint64_t>(0) = 16777216;
+}
+```
+
+### Output
+
+```
+Value in shared memory is: 42
+Modifying value in shared memory to 2^24...
+
+The value in shared memory is: 16777216
 ```
