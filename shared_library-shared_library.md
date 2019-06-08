@@ -26,6 +26,11 @@ Name | Description
 `path` | An UTF-8 encoded string that represents the relative or absolute path where the binary file is located
 `other` | An instance of `nes::shared_library`
 
+## Complexity
+
+2. Explicit
+3. Explicit
+
 ## Exceptions
 
 1. Does not throw
