@@ -61,13 +61,13 @@ public:
     using id = /*implementation-defined*/;
 
 public:
-    constexpr process() = default;
+    constexpr process() noexcept = default;
 
     process(const std::string& path, const std::string& working_directory);
     process(const std::string& path, process_options options);
     process(const std::string& path, const std::vector<std::string>& args, process_options options);
     process(const std::string& path, const std::string& working_directory, process_options options);
-    process(const std::string& path, std::vector<std::string> args = std::vector<std::string>{}, const std::string& working_directory = std::string{}, process_options options = process_options{});
+    explicit process(const std::string& path, std::vector<std::string> args = std::vector<std::string>{}, const std::string& working_directory = std::string{}, process_options options = process_options{});
     
     ~process();
 
