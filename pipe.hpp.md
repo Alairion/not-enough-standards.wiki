@@ -48,7 +48,7 @@ public:
     static constexpr std::size_t buf_size{/*implementation-defined*/};
 
 public:
-    constexpr basic_pipe_streambuf() = default;
+    basic_pipe_streambuf() = default;
 
     basic_pipe_streambuf(const std::string& name, std::ios_base::openmode mode);
 
@@ -74,7 +74,6 @@ protected:
     virtual std::streamsize xsgetn(char_type* s, std::streamsize count) override;
 };
 
-
 template<typename CharT, typename Traits = std::char_traits<CharT>>
 class basic_pipe_istream : public std::basic_istream<CharT, Traits>
 {
@@ -86,7 +85,7 @@ public:
     using off_type     = typename Traits::off_type;
 
 public:
-    constexpr basic_pipe_istream() = default;
+    basic_pipe_istream() = default;
 
     basic_pipe_istream(const std::string& name, std::ios_base::openmode mode = std::ios_base::in);
 
@@ -102,7 +101,7 @@ public:
     bool is_open() const noexcept;
     void close();
 
-    basic_pipe_streambuf<char_type, traits_type>* rdbuf() const;
+    basic_pipe_streambuf<char_type, traits_type>* rdbuf() const noexcept;
 };
 
 template<typename CharT, typename Traits = std::char_traits<CharT>>
@@ -116,7 +115,7 @@ public:
     using off_type     = typename Traits::off_type;
 
 public:
-    constexpr basic_pipe_ostream() = default;
+    basic_pipe_ostream() = default;
 
     basic_pipe_ostream(const std::string& name, std::ios_base::openmode mode = std::ios_base::out);
 
@@ -132,7 +131,7 @@ public:
     bool is_open() const noexcept;
     void close();
 
-    basic_pipe_streambuf<char_type, traits_type>* rdbuf() const;
+    basic_pipe_streambuf<char_type, traits_type>* rdbuf() const noexcept;
 };
 
 template<typename CharT = char, typename Traits = std::char_traits<CharT>>
