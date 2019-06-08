@@ -1,5 +1,4 @@
-[Home](https://github.com/Alairion/not-enough-standards/wiki)
-
+[Main Page](https://github.com/Alairion/not-enough-standards/wiki)  
 - [Shared Library](https://github.com/Alairion/not-enough-standards/wiki/shared_library.hpp)    
 - [Process](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)  
 - [Semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore.hpp)  
