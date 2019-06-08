@@ -30,7 +30,7 @@ public:
     using native_handle_type = /*implementation-defined*/;
 
 public:
-    constexpr shared_library() = default;
+    constexpr shared_library() noexcept = default;
     explicit shared_library(load_current_t);
     explicit shared_library(const std::string& path);
 
