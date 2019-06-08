@@ -26,7 +26,7 @@ public:
     using native_handle_type = /*implementation-defined*/;
 
 public:
-    semaphore(std::uint32_t initial_count = 0);
+    semaphore(std::size_t initial_count = 0);
 
     ~semaphore();
 
@@ -50,7 +50,7 @@ public:
     using native_handle_type = /*implementation-defined*/;
 
 public:
-    timed_semaphore(std::uint32_t initial_count = 0);
+    timed_semaphore(std::size_t initial_count = 0);
 
     ~timed_semaphore();
 
