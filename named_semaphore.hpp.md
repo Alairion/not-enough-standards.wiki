@@ -30,7 +30,7 @@ public:
     using native_handle_type = /*implementation_defined*/;
 
 public:
-    named_semaphore(const std::string& name, std::size_t initial_count = 0);
+    explicit named_semaphore(const std::string& name, std::size_t initial_count = 0);
 
     ~named_semaphore();
 
@@ -54,7 +54,7 @@ public:
     using native_handle_type = /*implementation_defined*/;
 
 public:
-    timed_named_semaphore(const std::string& name, std::size_t initial_count = 0);
+    explicit timed_named_semaphore(const std::string& name, std::size_t initial_count = 0);
 
     ~timed_named_semaphore();
 
