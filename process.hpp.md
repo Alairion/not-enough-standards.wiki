@@ -27,15 +27,22 @@ The namespace `nes::this_process` is used to get informations or modify the curr
 ## Synopsis
 
 ```cpp
+#if __has_include("pipe.hpp")
+    #define NES_PROCESS_PIPE_EXTENSION
+    #include "pipe.hpp"
+#endif
+
 namespace nes
 {
 
 enum class process_options : std::uint32_t
 {
     none = 0x00,
+#ifdef NES_PROCESS_PIPE_EXTENSION
     grab_stdout = 0x10,
     grab_stderr = 0x20,
-    grab_stdin = 0x40
+    grab_stdin = 0x40 
+#endif
 };
 
 constexpr process_options operator&(process_options left, process_options right) noexcept;
@@ -81,9 +88,11 @@ public:
     native_handle_type native_handle() const noexcept;
     id get_id() const noexcept;
 
+#ifdef NES_PROCESS_PIPE_EXTENSION
     pipe_ostream& stdin_stream() noexcept;
     pipe_istream& stdout_stream() noexcept;
     pipe_istream& stderr_stream() noexcept;
+#endif
 };
 
 
