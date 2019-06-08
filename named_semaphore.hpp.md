@@ -108,6 +108,7 @@ int main()
     {
         //Wait before releasing a resource
         std::this_thread::sleep_for(std::chrono::milliseconds{100});
+        //Increment the resource counter
         semaphore.release();
     }
 
