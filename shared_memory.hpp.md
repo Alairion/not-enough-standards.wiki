@@ -71,8 +71,8 @@ public:
 public:
     constexpr shared_memory() noexcept = default;
 
-    shared_memory(const std::string& name, std::uint64_t size);
-    shared_memory(const std::string& name, shared_memory_option options = shared_memory_option::none);
+    explicit shared_memory(const std::string& name, std::uint64_t size);
+    explicit shared_memory(const std::string& name, shared_memory_option options = shared_memory_option::none);
 
     ~shared_memory();
 
