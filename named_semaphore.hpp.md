@@ -104,7 +104,7 @@ int main()
     //Create the other process
     nes::process other{other_path, nes::process_options::grab_stdout};
 
-    for(std::size_t i{0}; i < 8; ++i)
+    for(std::size_t i{}; i < 8; ++i)
     {
         //Wait before releasing a resource
         std::this_thread::sleep_for(std::chrono::milliseconds{100});
