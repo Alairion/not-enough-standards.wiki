@@ -4,7 +4,7 @@ Not Enough Standards' semaphores are defined in header <nes/semaphore.hpp>
 
 ## Description
 
-`nes::semaphore` is a synchronization primitive that use a resource counter. When trying to acquire a resource, the calling thread is blocked until a resource is available.
+Semaphores are synchronization primitives that use a resource counter. When trying to acquire a resource, the calling thread is blocked until a resource is available.
 
 ### [nes::semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore.hpp)
 
