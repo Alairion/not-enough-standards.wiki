@@ -1,4 +1,4 @@
-# nes::[shared_library](https://github.com/Alairion/not-enough-standards/wiki/shared_library)::native_handle
+# [nes::shared_library](https://github.com/Alairion/not-enough-standards/wiki/shared_library)::native_handle
 
 ## Functions
 
