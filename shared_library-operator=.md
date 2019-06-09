@@ -18,4 +18,5 @@ Name | Description
 
 ## Exceptions
 
+1. Deleted
 2. Does not throw.
