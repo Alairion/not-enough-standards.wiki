@@ -16,6 +16,14 @@ None.
 
 1. None.
 
+## Preconditions
+
+1. `joinable()` returns `true`.
+
+## Postconditions
+
+1. `joinable()` returns `false`.
+
 ## Exceptions
 
 1. Throws a `std::runtime_error` if the process can not be joined or its return code can not be obtained.
