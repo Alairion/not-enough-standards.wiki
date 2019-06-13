@@ -32,14 +32,14 @@ Function | Description
 [`join`](https://github.com/Alairion/not-enough-standards/wiki/process-join) | Waits for process termination
 [`joinable`](https://github.com/Alairion/not-enough-standards/wiki/process-joinable) | Checks if the process is joinable
 [`active`](https://github.com/Alairion/not-enough-standards/wiki/process-active) | Checks if the process is still running (a non-active process can be joinable)
-[`detach`](https://github.com/Alairion/not-enough-standards/wiki/) | Permits the process to execute independently from the process instance
-[`kill`](https://github.com/Alairion/not-enough-standards/wiki/) | Forces the process to end
-[`return_code`](https://github.com/Alairion/not-enough-standards/wiki/) | Returns the return code of the process after a call to `join` or `kill`
-[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/) | Returns the underlying, implementation-defined, representation of the process
-[`get_id`](https://github.com/Alairion/not-enough-standards/wiki/) | Returns the unique identifier for the process
-[`stdin_stream`](https://github.com/Alairion/not-enough-standards/wiki/) | Returns the pipe linked to the process's standard input
-[`stdout_stream`](https://github.com/Alairion/not-enough-standards/wiki/) | Returns the pipe linked to the process's standard output
-[`stderr_stream`](https://github.com/Alairion/not-enough-standards/wiki/) | Returns the pipe linked to the process's standard error
+[`detach`](https://github.com/Alairion/not-enough-standards/wiki/process-detach) | Permits the process to execute independently from the process instance
+[`kill`](https://github.com/Alairion/not-enough-standards/wiki/process-kill) | Forces the process to end
+[`return_code`](https://github.com/Alairion/not-enough-standards/wiki/process-return_code) | Returns the return code of the process after a call to [`join`](https://github.com/Alairion/not-enough-standards/wiki/process-join) or [`kill`](https://github.com/Alairion/not-enough-standards/wiki/process-kill)
+[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/process-native_handle) | Returns the underlying, implementation-defined, representation of the process
+[`get_id`](https://github.com/Alairion/not-enough-standards/wiki/process-get_id) | Returns the unique identifier for the process
+[`stdin_stream`](https://github.com/Alairion/not-enough-standards/wiki/process-std_stream) | Returns the pipe linked to the process's standard input
+[`stdout_stream`](https://github.com/Alairion/not-enough-standards/wiki/process-std_stream) | Returns the pipe linked to the process's standard output
+[`stderr_stream`](https://github.com/Alairion/not-enough-standards/wiki/process-std_stream) | Returns the pipe linked to the process's standard error
 
 ## Example
 
