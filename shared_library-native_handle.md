@@ -8,6 +8,10 @@
 
 1. Returns the underlying, implementation-defined, representation of a shared library.
 
+## Parameters
+
+None.
+
 ## Return value
 
 1. Returns the underlying, implementation-defined, representation of a shared library. If the shared library was default-constructed or moved the returned value is a null handle.
