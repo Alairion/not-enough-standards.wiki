@@ -10,7 +10,7 @@
 
 ## Parameters
 
-1. None.
+None.
 
 ## Exceptions
 
