@@ -16,6 +16,10 @@ None.
 
 1. Returns `true` if the process is still running.
 
+## Preconditions
+
+1. `joinable()` returns `true`.
+
 ## Complexity
 
 1. Constant.
