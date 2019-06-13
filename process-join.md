@@ -14,7 +14,7 @@ None.
 
 ## Return value
 
-None.
+1. None.
 
 ## Exceptions
 
