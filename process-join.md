@@ -6,7 +6,7 @@
 (1) void join();
 ```
 
-1. Blocks the calling thread until the process ends. Once joined, `joinable()` returns `false`, and `return_code()` returns the value of the process's return code.
+1. Blocks the calling thread until the process ends. The process must be joinable. Once joined, `joinable()` returns `false`, and `return_code()` returns the value of the process's return code.
 
 ## Parameters
 
