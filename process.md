@@ -26,7 +26,7 @@ Type | Description
 
 Function | Description
 ---------|------------
-[`process`](https://github.com/Alairion/not-enough-standards/wiki/) | Constructs the process object
+[`process`](https://github.com/Alairion/not-enough-standards/wiki/process-process) | Constructs the process object
 [`~process`](https://github.com/Alairion/not-enough-standards/wiki/) | Destroys the process object
 [`operator=`](https://github.com/Alairion/not-enough-standards/wiki/) | Assigns a new handle to the process object
 [`join`](https://github.com/Alairion/not-enough-standards/wiki/) | Waits for process termination
