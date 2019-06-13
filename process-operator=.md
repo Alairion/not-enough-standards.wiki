@@ -21,6 +21,11 @@ Name | Description
 1. Deleted
 2. `*this`
 
+## Preconditions
+
+1. None
+2. `joinable()` returns `false`.
+
 ## Exceptions
 
 1. Deleted
