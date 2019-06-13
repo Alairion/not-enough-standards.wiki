@@ -16,6 +16,11 @@ Name | Description
 -----|-------------
 `other` | An instance of `nes::shared_library`
 
+## Return value
+
+1. Deleted
+2. `*this`
+
 ## Exceptions
 
 1. Deleted.
