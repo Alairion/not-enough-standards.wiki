@@ -6,7 +6,7 @@
 (1) bool joinable() const noexcept;
 ```
 
-1. Check if the process if joinable, i.e. represents a valid process. A default-constructed process is not joinable.
+1. Checks if the process if joinable, i.e. represents a valid process. A default-constructed process is not joinable.
 
 ## Parameters
 
