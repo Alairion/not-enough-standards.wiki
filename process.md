@@ -31,7 +31,7 @@ Function | Description
 [`operator=`](https://github.com/Alairion/not-enough-standards/wiki/process-operator=) | Assigns a new handle to the process object
 [`join`](https://github.com/Alairion/not-enough-standards/wiki/process-join) | Waits for process termination
 [`joinable`](https://github.com/Alairion/not-enough-standards/wiki/process-joinable) | Checks if the process is joinable
-[`active`](https://github.com/Alairion/not-enough-standards/wiki/) | Checks if the process is still running (a non-active process can be joinable)
+[`active`](https://github.com/Alairion/not-enough-standards/wiki/process-active) | Checks if the process is still running (a non-active process can be joinable)
 [`detach`](https://github.com/Alairion/not-enough-standards/wiki/) | Permits the process to execute independently from the process instance
 [`kill`](https://github.com/Alairion/not-enough-standards/wiki/) | Forces the process to end
 [`return_code`](https://github.com/Alairion/not-enough-standards/wiki/) | Returns the return code of the process after a call to `join` or `kill`
