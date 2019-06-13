@@ -18,8 +18,8 @@ Name | Description
 
 ## Return value
 
-1. Deleted
-2. `*this`
+1. Deleted.
+2. `*this`.
 
 ## Preconditions
 
