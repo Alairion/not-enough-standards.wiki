@@ -12,9 +12,13 @@
 
 1. None.
 
+## Preconditions
+
+1. `joinable()` returns `false`.
+
 ## Exceptions
 
-1. Does not throw
+1. Does not throw.
 
 ## Implementation details
 
