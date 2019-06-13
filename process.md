@@ -28,7 +28,7 @@ Function | Description
 ---------|------------
 [`process`](https://github.com/Alairion/not-enough-standards/wiki/process-process) | Constructs the process object
 [`~process`](https://github.com/Alairion/not-enough-standards/wiki/process-~process) | Destroys the process object
-[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/) | Assigns a new handle to the process object
+[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/process-operator=) | Assigns a new handle to the process object
 [`join`](https://github.com/Alairion/not-enough-standards/wiki/) | Waits for process termination
 [`joinable`](https://github.com/Alairion/not-enough-standards/wiki/) | Checks if the process is joinable
 [`active`](https://github.com/Alairion/not-enough-standards/wiki/) | Checks if the process is still running (a non-active process can be joinable)
