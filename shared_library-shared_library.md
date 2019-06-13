@@ -10,12 +10,12 @@
 (5) shared_library(shared_library&& other) noexcept;
 ```
 
-1. Construct an empty shared library. A default constructed shared library does not represent any object. You must not call [`load`](https://github.com/Alairion/not-enough-standards/wiki/shared_library-load) on it.  
-2. Construct a shared library that represents the calling binary. It allows you to dynamically access functions within you executable or your shared library using a literal identifier.  
+1. Constructs an empty shared library. A default constructed shared library does not represent any object. You must not call [`load`](https://github.com/Alairion/not-enough-standards/wiki/shared_library-load) on it.  
+2. Constructs a shared library that represents the calling binary. It allows you to dynamically access functions within you executable or your shared library using a literal identifier.  
 For executable files, you will probably need to change some linker setting in order to export functions' symbols correctly.
-3. Construct a shared library that represents the specified binary.
+3. Constructs a shared library that represents the specified binary.
 4. Deleted copy-constructor.
-5. Move constructor. Initialize the new shared library with the content `other`. After this call, `other` does no longer represents a valid binary.
+5. Move constructor. Initializes the new shared library with the content `other`. After this call, `other` does no longer represents a valid binary.
 
 `path` must not be an empty string.
 
