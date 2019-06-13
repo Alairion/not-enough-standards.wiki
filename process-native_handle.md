@@ -8,6 +8,10 @@
 
 1. Returns the underlying, implementation-defined, representation of a process.
 
+## Parameters
+
+None.
+
 ## Return value
 
 1. Returns the underlying, implementation-defined, representation of a process. If the process was default-constructed or moved the returned value is a null handle.
