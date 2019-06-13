@@ -1,4 +1,4 @@
-# [nes::process](https://github.com/Alairion/not-enough-standards/wiki/)::get_id
+# [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)::get_id
 
 ## Functions
 
