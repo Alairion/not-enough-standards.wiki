@@ -1,0 +1,29 @@
+# [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)::detach
+
+## Functions
+
+```cpp
+(1) void detach();
+```
+
+1. Permits the process to run independently from the process object. After a call to `detach`, the process object no longer represents a valid process.
+
+## Parameters
+
+None.
+
+## Return value
+
+1. None.
+
+## Preconditions
+
+1. `joinable()` returns `true`.
+
+## Postconditions
+
+1. `joinable()` returns `false`.
+
+## Exceptions
+
+1. May throw a `std::runtime_error` if the process can not be detached.
