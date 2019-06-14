@@ -12,9 +12,9 @@ The namespace `nes::this_process` is used to get informations or modify the curr
 
 [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process) is the main class of this header. On construction, this class create a child process that can be detached, waited or killed. The behaviour and interface of this class is similar to [`std::thread`](https://en.cppreference.com/w/cpp/thread/thread), so if you are used to use [`std::thread`](https://en.cppreference.com/w/cpp/thread/thread) you won't get any trouble using [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process).
 
-### [nes::process::id](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)
+### [nes::process::id](https://github.com/Alairion/not-enough-standards/wiki/process-id)
 
-`nes::process::id` is a trivially copyable type that serves as a unique identifier of a process within the system.
+[`nes::process::id`](https://github.com/Alairion/not-enough-standards/wiki/process-id) is a trivially copyable type that serves as a unique identifier of a process within the system.
 
 ### [nes::process_options](https://github.com/Alairion/not-enough-standards/wiki/process_options)
 
