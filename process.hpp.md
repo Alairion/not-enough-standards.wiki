@@ -5,12 +5,12 @@ Not Enough Standards' process management utilities are defined in header <nes/pr
 ## Description
 
 This header contains everything you need in order to create and manage child processes, and also get and set informations of the current process.  
-The class `nes::process` is used to create child processes.  
+The class [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process) is used to create child processes.  
 The namespace `nes::this_process` is used to get informations or modify the current process.
 
 ### [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)
 
-`nes::process` is the main class of this header. On construction, this class create a child process that can be detached, waited or killed. The behaviour and interface of this class is similar to `std::thread`, so if you are used to use `std::thread` you won't get any trouble using `nes::process`.
+[`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process) is the main class of this header. On construction, this class create a child process that can be detached, waited or killed. The behaviour and interface of this class is similar to [`std::thread`](https://en.cppreference.com/w/cpp/thread/thread), so if you are used to use [`std::thread`](https://en.cppreference.com/w/cpp/thread/thread) you won't get any trouble using [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process).
 
 ### [nes::process::id](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)
 
@@ -18,7 +18,7 @@ The namespace `nes::this_process` is used to get informations or modify the curr
 
 ### [nes::process_options](https://github.com/Alairion/not-enough-standards/wiki/process_options)
 
-`nes::process_options` is a bitmask type that specifies additional options for `nes::process`.
+`nes::process_options` is a [bitmask type](https://en.cppreference.com/w/cpp/named_req/BitmaskType) that specifies additional options for [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process).
 
 ### [nes::this_process](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)
 
