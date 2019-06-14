@@ -16,7 +16,7 @@ They share their lifetime with the process object, but you can move them and the
 These pipes have the same behaviour as the ones defined in [`<nes/pipe.hpp>`](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp), so it can turn into deadlocks if not used correctly.  
 If you close/destroy a grabbed stream, the child can run into an error if it use the other end of the closed/destroyed stream.  
 Also, you should not call [`join`](https://github.com/Alairion/not-enough-standards/wiki/process-join) before all grabbed streams become "end-of-file" because it can deadlock both processes if the child is still using them.  
-The pipes stay valid after a call to [`detach`](https://github.com/Alairion/not-enough-standards/wiki/process-detach) and still have all properties listed above.  
+The pipes stay valid after a call to [`detach`](https://github.com/Alairion/not-enough-standards/wiki/process-detach) and still have all properties listed above, so you must keep them alive as long as the child is running.
 
 These pipes will become "end-of-file" after a call to [`join`](https://github.com/Alairion/not-enough-standards/wiki/process-join), or a successful call to [`kill`](https://github.com/Alairion/not-enough-standards/wiki/process-kill) because the other end will be closed.  
 
