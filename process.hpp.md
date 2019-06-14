@@ -6,7 +6,7 @@ Not Enough Standards' process management utilities are defined in header <nes/pr
 
 This header contains everything you need in order to create and manage child processes, and also get and set informations of the current process.  
 The class [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process) is used to create child processes.  
-The namespace `nes::this_process` is used to get informations or modify the current process.
+The namespace [`nes::this_process`](https://github.com/Alairion/not-enough-standards/wiki/this_process) is used to get informations or modify the current process.
 
 ### [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)
 
@@ -14,7 +14,7 @@ The namespace `nes::this_process` is used to get informations or modify the curr
 
 ### [nes::process::id](https://github.com/Alairion/not-enough-standards/wiki/process-id)
 
-[`nes::process::id`](https://github.com/Alairion/not-enough-standards/wiki/process-id) is a trivially copyable type that serves as a unique identifier of a process within the system.
+[`nes::process::id`](https://github.com/Alairion/not-enough-standards/wiki/process-id) is a [trivially copyable type](https://en.cppreference.com/w/cpp/named_req/TriviallyCopyable) that serves as a unique identifier of a process within the system.
 
 ### [nes::process_options](https://github.com/Alairion/not-enough-standards/wiki/process_options)
 
