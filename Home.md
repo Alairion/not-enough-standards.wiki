@@ -11,7 +11,7 @@ The documentation is organized by file. Each file of the library is a complete s
 Header | Features
 -------|---------
 [`shared_library.hpp`](https://github.com/Alairion/not-enough-standards/wiki/shared_library.hpp)| Provide a simple interface for shared library loading. i.e. shared objects (.so) and dynamic-link libraries (.dll).
-[`process.hpp`](https://github.com/Alairion/not-enough-standards/wiki/process.hpp) (WIP) | Provide an interface for creating processes and modify or get information about the current process. Depends of `pipe.hpp`.
+[`process.hpp`](https://github.com/Alairion/not-enough-standards/wiki/process.hpp) | Provide an interface for creating processes and modify or get information about the current process. Depends of `pipe.hpp`.
 [`semaphore.hpp`](https://github.com/Alairion/not-enough-standards/wiki/semaphore.hpp) (WIP) | Provide an interface for semaphores and timed semaphores management. A semaphore is a synchronization primitive that use a resource counter. When trying to acquire a resource, the calling thread is blocked until a resource is available.
 [`pipe.hpp`](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp) (WIP) | Provide standard streambufs and streams for pipe management. Support both anonymous and named pipes (for inter-process communication). A pipe is a data stream between a reader and a writer. For example, the standard output is a pipe where the reader is, in most cases, a display and the writer is the program.
 [`shared_memory.hpp`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory.hpp) (WIP) | Provide an interface for shared memory creation and mapping. Shared memory is a segment of memory that can be shared among multiple processes, using a literal identifier.
