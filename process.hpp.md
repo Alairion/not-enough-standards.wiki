@@ -20,9 +20,9 @@ The namespace `nes::this_process` is used to get informations or modify the curr
 
 [`nes::process_options`](https://github.com/Alairion/not-enough-standards/wiki/process_options) is a [bitmask type](https://en.cppreference.com/w/cpp/named_req/BitmaskType) that specifies additional options for [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process).
 
-### [nes::this_process](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)
+### [nes::this_process](https://github.com/Alairion/not-enough-standards/wiki/this_process)
 
-`nes::this_process` namespace can be used to get the current process id, the current process working directory, and to modify the current process working directory.
+[`nes::this_process`](https://github.com/Alairion/not-enough-standards/wiki/this_process) namespace can be used to get the current process id, the current process working directory, and to modify the current process working directory.
 
 ## Synopsis
 
