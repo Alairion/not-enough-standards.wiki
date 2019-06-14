@@ -27,3 +27,8 @@ None.
 ## Exceptions
 
 1. May throw a `std::runtime_error` if the process can not be detached.
+
+## Implementation details
+
+1. On Windows, closes the handles  
+On Posix systems, just "forget" the child's id. Note: if the parent process ends before the child, the child becomes an [orphan process](https://en.wikipedia.org/wiki/Orphan_process), otherwise it becomes a [zombie process](https://en.wikipedia.org/wiki/Zombie_process) until the parent ends.
