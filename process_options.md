@@ -16,7 +16,8 @@ enum class process_options : std::uint32_t
 
 ## Description
 
-`nes::process_options` is an enumeration that defines additional flags that can be given to [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process)'s constructor.
+`nes::process_options` is an enumeration that defines additional flags that can be given to [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process)'s constructor.  
+`nes::process_options` is a bitmask type.
 
 `grab_stdout`, `grab_stderr` and `grab_stdin` values are only defined if the file [`"pipe.hpp"`](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp) is present.
 
