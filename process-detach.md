@@ -8,6 +8,8 @@
 
 1. Permits the process to run independently from the process object. After a call to `detach`, the process object no longer represents a valid process.
 
+**Note:** on Posix systems, if the parent process ends before the detached child, the child becomes an [orphan process](https://en.wikipedia.org/wiki/Orphan_process), otherwise it becomes a [zombie process](https://en.wikipedia.org/wiki/Zombie_process) until the parent ends.
+
 ## Parameters
 
 None.
@@ -31,4 +33,4 @@ None.
 ## Implementation details
 
 1. On Windows, closes the handles  
-On Posix systems, just "forget" the child's id. Note: if the parent process ends before the child, the child becomes an [orphan process](https://en.wikipedia.org/wiki/Orphan_process), otherwise it becomes a [zombie process](https://en.wikipedia.org/wiki/Zombie_process) until the parent ends.
+On Posix systems, just "forget" the child's id.
