@@ -20,7 +20,7 @@ Type | Description
 -----|------------
 `native_handle_type` | The underlying, implementation-defined, representation of a process
 `return_code_type` | An integral type representing the return code of a process
-[`id`](https://github.com/Alairion/not-enough-standards/wiki/process.hpp) | A trivially copyable type that is a unique identifier for a process
+[`id`](https://github.com/Alairion/not-enough-standards/wiki/process id) | A trivially copyable type that is a unique identifier for a process
 
 ## Public Member functions
 
