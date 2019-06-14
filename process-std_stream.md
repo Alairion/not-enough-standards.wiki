@@ -1,4 +1,4 @@
-# [nes::process](https://github.com/Alairion/not-enough-standards/wiki/)::stdin_stream, [nes::process](https://github.com/Alairion/not-enough-standards/wiki/)::stdout_stream,  [nes::process](https://github.com/Alairion/not-enough-standards/wiki/)::stderr_stream
+# [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)::stdin_stream, [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)::stdout_stream,  [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)::stderr_stream
 
 ## Functions
 
