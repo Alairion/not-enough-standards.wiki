@@ -16,7 +16,7 @@ The namespace `nes::this_process` is used to get informations or modify the curr
 
 `nes::process::id` is a trivially copyable type that serves as a unique identifier of a process within the system.
 
-### [nes::process_options](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)
+### [nes::process_options](https://github.com/Alairion/not-enough-standards/wiki/process_option)
 
 `nes::process_options` is a bitmask type that specifies additional options for `nes::process`.
 
