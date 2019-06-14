@@ -6,7 +6,7 @@ Here, you will find the documentation of the library, and also some examples.
 
 **The Wiki is still a work in progress**, and there are probably a lot of grammatical errors and typos.
 
-The documentation is organized by file. Each file of the library is a complete set of features. The library is actually composed of the following files:
+The documentation is organized by file. Each file of the library is a complete set of features. The library is currently composed of the following files:
 
 Header | Features
 -------|---------
