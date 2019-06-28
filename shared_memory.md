@@ -12,7 +12,9 @@ class shared_memory;
 
 A shared memory object is just a named link to a memory segment, shareable between multiple processes.  
 The shared memory itself can not be used, it must be mapped into the process private memory. A map is a memory segment within the process private memory that is linked to the shared memory, i.e. a read or write operation on the map will be redirected into the shared memory segment.  
-A map have a fixed size and starts at a specified offset within the shared memory segment. (see `map` and `raw_map`)
+A map have a fixed size and starts at a specified offset within the shared memory segment. (see [`map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) and [`raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map))
+
+Here is an illustration of how shared memory works:
 
 ![Shared memory](https://github.com/Alairion/not-enough-standards/wiki/assets/shared_memory.png)
 
@@ -20,15 +22,20 @@ A map have a fixed size and starts at a specified offset within the shared memor
 
 Type | Description
 -----|------------
-
-## Constants
-
-
+`native_handle_type`  | The underlying, implementation-defined, representation of a shared memory object
 
 ## Public Member functions
 
 Function | Description
 ---------|------------
+[`shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-shared_memory) | Create a new, or open an existing, shared memory object.
+[`~shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-~shared_memory) | 
+[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-operator=) | 
+[`map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | 
+[`shared_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | 
+[`raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map) | 
+[`shared_raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map) | 
+[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-native_handle) | 
 
 ## Example
 
