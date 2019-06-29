@@ -28,14 +28,14 @@ Type | Description
 
 Function | Description
 ---------|------------
-[`shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-shared_memory) | Create a new, or open an existing, shared memory object.
-[`~shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-~shared_memory) | 
-[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-operator=) | 
-[`map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | 
-[`shared_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | 
-[`raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map) | 
-[`shared_raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map) | 
-[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-native_handle) | 
+[`shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-shared_memory) | Create a new, or open an existing, shared memory object
+[`~shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-~shared_memory) | Destroys the shared_memory object
+[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-operator=) | Assigns the shared memory object
+[`map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | Maps the shared memory object in the process private memory
+[`shared_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | Maps the shared memory object in the process private memory
+[`raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map) | Maps the shared memory object in the process private memory using a size defined at runtime
+[`shared_raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map) | Maps the shared memory object in the process private memory using a size defined at runtime
+[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-native_handle) | Returns the underlying, implementation-defined, representation of a shared library
 
 ## Example
 
