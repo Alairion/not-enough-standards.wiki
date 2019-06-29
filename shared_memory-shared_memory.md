@@ -11,7 +11,7 @@
 ```
 
 1. Constructs an empty shared memory. A default-constructed shared memory object is not associated with any memory.
-2. Creates a new shared memory object with the specified name and size.
+2. Creates a new shared memory object with the specified name and size. The newly created shared memory is filled with 0.
 3. Opens an existing shared memory object. If `options` is [`nes::shared_memory_options::constant`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options) then the shared memory object can only be mapped for read-only access.
 4. Deleted copy-constructor.
 5. Move constructor. Initializes the new shared memory with the content `other`. After this call, other does no longer represents any shared memory object.
