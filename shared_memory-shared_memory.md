@@ -10,21 +10,21 @@
 
 1. Constructs an empty shared memory. A default-constructed shared memory object is not associated with any memory.
 2. Creates a new shared memory object with the specified name and size.
-3. Opens an existing shared memory object. If `options` is `nes::shared_memory_option::constant` then the shared memory object can only be mapped for read-only access.
+3. Opens an existing shared memory object. If `options` is [`nes::shared_memory_option::constant`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options) then the shared memory object can only be mapped for read-only access.
 
 ## Parameters
 
 Name | Description
 -----|-------------
 `name` | The UTF-8 encoded name of the shared memory object
-`size` | The requested size, in bytes, of the shared memory object. You are guaranteed the the newly created shared memory object has a size of **at least** `size` bytes.
-`options` | Additional flags. `nes::shared_memory_option::constant` prevents from read-write access to the shared memory.
+`size` | The requested size, in bytes, of the shared memory object. The newly created shared memory object has a size of **at least** `size` bytes.
+`options` | Additional flags. [`nes::shared_memory_option::constant`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options) prevents from read-write access to the shared memory.
 
 ## Preconditions
  
 `name` must not be empty.  
 `size` must be more than 0.  
-`options` must be `nes::shared_memory_option::none` or `nes::shared_memory_option::constant`.
+`options` must be [`nes::shared_memory_option::none`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options) or [`nes::shared_memory_option::constant`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options).
 
 ## Complexity
 
