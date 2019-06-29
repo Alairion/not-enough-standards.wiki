@@ -12,7 +12,7 @@ class shared_memory;
 
 A shared memory object is just a named link to a memory segment, shareable between multiple processes.  
 The shared memory itself can not be used, it must be mapped into the process private memory. A map is a memory segment within the process private memory that is linked to the shared memory, i.e. a read or write operation on the map will be redirected into the shared memory segment.  
-A map have a fixed size and starts at a specified offset within the shared memory segment. (see [`map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) and [`raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map))
+A map have a fixed size and starts at a specified offset within the shared memory segment. (see [`nes::shared_memory::map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map))
 
 Here is an illustration of how shared memory works:
 
@@ -33,8 +33,6 @@ Function | Description
 [`operator=`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-operator=) | Assigns the shared memory object
 [`map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | Maps the shared memory object in the process private memory
 [`shared_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | Maps the shared memory object in the process private memory
-[`raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map) | Maps the shared memory object in the process private memory using a size defined at runtime
-[`shared_raw_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-raw_map) | Maps the shared memory object in the process private memory using a size defined at runtime
 [`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-native_handle) | Returns the underlying, implementation-defined, representation of a shared library
 
 ## Example
