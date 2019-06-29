@@ -1,4 +1,4 @@
-# [nes::shared_memory ](https://github.com/Alairion/not-enough-standards/wiki/)::~shared_memory 
+# [nes::shared_memory](https://github.com/Alairion/not-enough-standards/wiki/shared_memory )::~shared_memory 
 
 ## Functions
 
