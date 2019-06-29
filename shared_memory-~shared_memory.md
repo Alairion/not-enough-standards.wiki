@@ -21,4 +21,4 @@ None.
 ## Implementation details
 
 1. On Windows, the handle is closed using `CloseHandle`  
-On Posix systems, the handle is closed using `close`, but the the filesystem name of the shared memory is **not** removed, i.e. `shm_unlink` is never called
+On Posix systems, the handle is closed using `close`, but the the filesystem entry of the shared memory is **not** removed, i.e. `shm_unlink` is never called
