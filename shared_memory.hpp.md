@@ -13,7 +13,7 @@ On mapping or opening, you may ask the system to mark the mapped part as read-on
 
 ### [nes::shared_memory](https://github.com/Alairion/not-enough-standards/wiki/shared_memory)
 
-`nes::shared_memory` is the main class of this header. It represents a shared memory segment. On construction, it will create a new, or open an existing, shared memory object. A shared memory object must be mapped into the virtual space of the process in order to be used.
+[`nes::shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory) is the main class of this header. It represents a shared memory segment. On construction, it will create a new, or open an existing, shared memory object. A shared memory object must be mapped into the virtual space of the process in order to be used.
 
 ### [nes::shared_memory_options](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options)
 
