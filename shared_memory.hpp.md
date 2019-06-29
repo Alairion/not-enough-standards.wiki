@@ -11,13 +11,13 @@ As any type of memory, shared memory access must be synchronized if multiple pro
 
 On mapping or opening, you may ask the system to mark the mapped part as read-only segment for your process. It is a good practice if you don't need to write on this segment. A write operation on a read-only segment will be cancelled and your process will receive an access violation error (segmentation fault). This is useful to prevent from corruption of a memory segment that is not yours.
 
-### [nes::shared_memory](https://github.com/Alairion/not-enough-standards/wiki/shared_memory.hpp)
+### [nes::shared_memory](https://github.com/Alairion/not-enough-standards/wiki/shared_memory)
 
 `nes::shared_memory` is the main class of this header. It represents a shared memory segment. On construction, it will create a new, or open an existing, shared memory object. A shared memory object must be mapped into the virtual space of the process in order to be used.
 
-### [nes::shared_memory_option](https://github.com/Alairion/not-enough-standards/wiki/shared_memory.hpp)
+### [nes::shared_memory_options](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options)
 
-`nes::shared_memory_option` is a bitmask type that specifies additional options for `nes::shared_memory`.
+[`nes::shared_memory_options`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options) is a bitmask type that specifies additional options for [`nes::shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory).
 
 ## Synopsis
 
@@ -27,19 +27,19 @@ namespace nes
 
 static constexpr const char* shared_memory_root = /*implementation-defined*/;
 
-enum class shared_memory_option : std::uint32_t
+enum class shared_memory_options : std::uint32_t
 {
     none = 0x00,
     constant = 0x01
 };
 
-constexpr shared_memory_option operator&(shared_memory_option left, shared_memory_option right) noexcept;
-constexpr shared_memory_option& operator&=(shared_memory_option& left, shared_memory_option right) noexcept;
-constexpr shared_memory_option operator|(shared_memory_option left, shared_memory_option right) noexcept;
-constexpr shared_memory_option& operator|=(shared_memory_option& left, shared_memory_option right) noexcept;
-constexpr shared_memory_option operator^(shared_memory_option left, shared_memory_option right) noexcept;
-constexpr shared_memory_option& operator^=(shared_memory_option& left, shared_memory_option right) noexcept;
-constexpr shared_memory_option operator~(shared_memory_option value) noexcept;
+constexpr shared_memory_options operator&(shared_memory_options left, shared_memory_options right) noexcept;
+constexpr shared_memory_options& operator&=(shared_memory_options& left, shared_memory_options right) noexcept;
+constexpr shared_memory_options operator|(shared_memory_options left, shared_memory_options right) noexcept;
+constexpr shared_memory_options& operator|=(shared_memory_options& left, shared_memory_options right) noexcept;
+constexpr shared_memory_options operator^(shared_memory_options left, shared_memory_options right) noexcept;
+constexpr shared_memory_options& operator^=(shared_memory_options& left, shared_memory_options right) noexcept;
+constexpr shared_memory_options operator~(shared_memory_options value) noexcept;
 
 template<typename T>
 struct map_deleter
@@ -72,7 +72,7 @@ public:
     constexpr shared_memory() noexcept = default;
 
     explicit shared_memory(const std::string& name, std::uint64_t size);
-    explicit shared_memory(const std::string& name, shared_memory_option options = shared_memory_option::none);
+    explicit shared_memory(const std::string& name, shared_memory_options options = shared_memory_option::none);
 
     ~shared_memory();
 
@@ -83,13 +83,16 @@ public:
     shared_memory& operator=(shared_memory&& other) noexcept;
 
     template<typename T>
-    unique_map_t<T> map(std::uint64_t offset, shared_memory_option options = (std::is_const<T>::value ? shared_memory_option::constant : shared_memory_option::none)) const;
+    unique_map_t<T> map(std::uint64_t offset, shared_memory_options options = (std::is_const<T>::value ? shared_memory_options::constant : shared_memory_options::none)) const;
     template<typename T>
-    shared_map_t<T> shared_map(std::uint64_t offset, shared_memory_option options = (std::is_const<T>::value ? shared_memory_option::constant : shared_memory_option::none)) const;
+    shared_map_t<T> shared_map(std::uint64_t offset, shared_memory_options options = (std::is_const<T>::value ? shared_memory_options::constant : shared_memory_options::none)) const;
     
-    unique_raw_map_t raw_map(std::uint64_t offset, std::size_t size, shared_memory_option options = shared_memory_option::none) const;
-    shared_raw_map_t shared_raw_map(std::uint64_t offset, std::size_t size, shared_memory_option options = shared_memory_option::none) const;
+    template<typename T, typename ValueType = typename std::remove_extent<T>::type>
+    unique_map_t<T> map(std::uint64_t offset, std::size_t count, shared_memory_options options = (std::is_const<ValueType>::value ? shared_memory_options::constant : shared_memory_options::none)) const;
     
+    template<typename T, typename ValueType = typename std::remove_extent<T>::type>
+    shared_map_t<T> shared_map(std::uint64_t offset, std::size_t count, shared_memory_options options = (std::is_const<ValueType>::value ? shared_memory_options::constant : shared_memory_options::none)) const;
+
     native_handle_type native_handle() const noexcept;
 };
 
@@ -144,7 +147,7 @@ int main()
 int main()
 {
     //Open the shared memory object. nes::shared_memory_option::constant prevent from read-write mapping
-    nes::shared_memory memory{"nes_example_shared_memory", nes::shared_memory_option::constant};
+    nes::shared_memory memory{"nes_example_shared_memory", nes::shared_memory_options::constant};
     //Read the value written by the parent process
     std::cout << "Value in shared memory is: " << *memory.map<const std::uint64_t>(0) << std::endl;
     
