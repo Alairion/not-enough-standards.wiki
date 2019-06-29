@@ -17,14 +17,16 @@ For executable files, you will probably need to change some linker setting in or
 4. Deleted copy-constructor.
 5. Move constructor. Initializes the new shared library with the content `other`. After this call, `other` does no longer represents a valid binary.
 
-`path` must not be an empty string.
-
 ## Parameters
 
 Name | Description
 -----|-------------
 `path` | An UTF-8 encoded string that represents the relative or absolute path where the binary file is located
 `other` | An instance of `nes::shared_library`
+
+## Preconditions
+
+`path` must not be an empty string.
 
 ## Complexity
 
