@@ -37,9 +37,9 @@ Function | Description
 
 ## Example
 
-Here is an example in which we share a variable between two processes.
-`main.cpp` is the main file of the parent process.
-`other.cpp` is the main file of the child process.
+Here is an example in which we share a variable between two processes.  
+`main.cpp` is the main file of the parent process.  
+`other.cpp` is the main file of the child process.  
 `Output` is the standard output of the parent process.
 
 ### main.cpp
