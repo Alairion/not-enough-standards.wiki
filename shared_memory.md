@@ -47,7 +47,7 @@ Here is an example in which we share a variable between two processes.
 ```cpp
 #include <iostream>
 
-#include <nes/shared_memory>
+#include <nes/shared_memory.hpp>
 #include <nes/process.hpp>
 
 int main()
@@ -78,7 +78,7 @@ int main()
 ```cpp
 #include <iostream>
 
-#include <nes/shared_memory>
+#include <nes/shared_memory.hpp>
 
 int main()
 {
