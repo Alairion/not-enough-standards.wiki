@@ -20,7 +20,7 @@
 
 Name | Description
 -----|-------------
-`name` | The UTF-8 encoded name of the shared memory object
+`name` | The UTF-8 encoded name of the shared memory object. The real name of the shared object is `shared_memory_root  + name`.
 `size` | The requested size, in bytes, of the shared memory object. The newly created shared memory object has a size of **at least** `size` bytes.
 `options` | Additional flags. [`nes::shared_memory_options::constant`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options) prevents from read-write access to the shared memory.
 `other` | An instance of `nes::shared_memory`
