@@ -12,12 +12,6 @@
 1. Load a function within the binary. This function returns a pointer to the specified function, or `nullptr` if the function can not be found.
 2. Calls `load<Func*>(symbol)`.
 
-The first overload (1) resolves only if `Func` is a function pointer.  
-The second overload (2) resolves only if `Func` is a function.  
-
-A call of `load` on a default-constructed or moved `shared_library` is undefined-behaviour.  
-`symbol` must not be an empty string.
-
 ## Parameters
 
 Name | Description
@@ -29,15 +23,21 @@ Name | Description
 1. Return a function pointer, of type `Func`, on the requested function, on if it can be found. Otherwise, return `nullptr`.
 2. Return a function pointer, of type `Func*`, on the requested function, on if it can be found. Otherwise, return `nullptr`.
 
+## Preconditions
+
+`*this` must represents a valid binary.  
+`symbol` must not be an empty string.
+
+1. Resolves only if `Func` is a function pointer.  
+2. Resolves only if `Func` is a function.  
+
 ## Complexity
 
-1. Constant.
-2. Constant.
+Constant.
 
 ## Exceptions
 
-1. Does not throw
-2. Does not throw.
+Does not throw.
 
 ## Implementation details
 
