@@ -20,6 +20,10 @@ The pipes stay valid after a call to [`detach`](https://github.com/Alairion/not-
 
 These pipes will become "end-of-file" after a call to [`join`](https://github.com/Alairion/not-enough-standards/wiki/process-join), or a successful call to [`kill`](https://github.com/Alairion/not-enough-standards/wiki/process-kill) because the other end will be closed.  
 
+1. Get the pipe linked to the process standard input.
+2. Get the pipe linked to the process standard output.
+3. Get the pipe linked to the process standard error.
+
 ## Parameters
 
 None.
@@ -40,6 +44,4 @@ The file [`"pipe.hpp"`](https://github.com/Alairion/not-enough-standards/wiki/pi
 
 ## Exceptions
 
-1. Does not throw.
-2. Does not throw.
-3. Does not throw.
+Does not throw.
