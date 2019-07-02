@@ -52,6 +52,12 @@ struct map_deleter
 };
 
 template<typename T>
+struct map_deleter<T[]>
+{
+    void operator()(T* ptr) const noexcept;
+};
+
+template<typename T>
 using unique_map_t = std::unique_ptr<T, map_deleter<T>>;
 template<typename T>
 using shared_map_t = std::shared_ptr<T>;
