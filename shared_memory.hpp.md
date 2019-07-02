@@ -19,6 +19,10 @@ On mapping or opening, you may ask the system to mark the mapped part as read-on
 
 [`nes::shared_memory_options`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory_options) is a bitmask type that specifies additional options for [`nes::shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory).
 
+### [nes::unique_map_t](https://github.com/Alairion/not-enough-standards/wiki/map_t), [nes::shared_map_t](https://github.com/Alairion/not-enough-standards/wiki/map_t), [nes::weak_map_t](https://github.com/Alairion/not-enough-standards/wiki/map_t)
+
+Smart pointer that represents a mapped region of a shared memory object.
+
 ## Synopsis
 
 ```cpp
