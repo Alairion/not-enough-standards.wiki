@@ -20,7 +20,7 @@ enum class shared_memory_options : std::uint32_t
 Name | Description
 -----|------------
 `none` | No additional parameters, i.e. does nothing
-`constant` | A [`nes::shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory) opened with this flag can only be mapped for read-only access. A call to [`nes::shared_memory::map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) with this flag will create a read-only map.
+`constant` | A [`nes::shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory) opened with this flag can only be mapped for read-only access. A call to [`nes::shared_memory::map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) with this flag will create a read-only map
 
 ## Example
 
