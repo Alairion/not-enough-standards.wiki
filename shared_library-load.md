@@ -3,9 +3,9 @@
 ## Functions
 
 ```cpp
-template<typename Func, typename = std::enable_if_t<std::is_pointer_v<Func> && std::is_function_v<std::remove_pointer_t<Func>>>>
+    template<typename Func, typename = std::enable_if_t<std::is_pointer_v<Func> && std::is_function_v<std::remove_pointer_t<Func>>>>
 (1) Func load(const std::string& symbol) const noexcept;
-template<typename Func, typename = std::enable_if_t<std::is_function_v<Func>>>
+    template<typename Func, typename = std::enable_if_t<std::is_function_v<Func>>>
 (2) Func* load(const std::string& symbol) const noexcept;
 ```
 
