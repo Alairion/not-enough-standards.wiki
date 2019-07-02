@@ -21,7 +21,7 @@ On mapping or opening, you may ask the system to mark the mapped part as read-on
 
 ### [nes::unique_map_t](https://github.com/Alairion/not-enough-standards/wiki/map_t), [nes::shared_map_t](https://github.com/Alairion/not-enough-standards/wiki/map_t), [nes::weak_map_t](https://github.com/Alairion/not-enough-standards/wiki/map_t)
 
-Smart pointer that represents a mapped region of a shared memory object.
+Smart pointers that represent a mapped region of a shared memory object.
 
 ## Synopsis
 
