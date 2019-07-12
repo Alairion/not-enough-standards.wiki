@@ -1,0 +1,22 @@
+# [nes::semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore)::release
+
+## Functions
+
+```cpp
+(1) void release();
+```
+
+1. Increments the resource counter.
+
+## Return value
+
+None.
+
+## Exceptions
+
+1. May throw an exception if the resource counter can not be incremented.
+
+## Implementation details
+
+1. On Windows, calls `ReleaseSemaphore`  
+On Posix systems, calls `sem_post`
