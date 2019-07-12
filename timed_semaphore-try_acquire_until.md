@@ -3,7 +3,7 @@
 ## Functions
 
 ```cpp
-    template<class Clock, class Duration>
+    template<typename Clock, typename Duration>
 (1) bool try_acquire_until(const std::chrono::time_point<Clock, Duration>& time_point);
 ```
 
