@@ -8,11 +8,11 @@ Semaphores are synchronization primitives that use a resource counter. When tryi
 
 Unlike mutexes, semaphores don't have any notion of ownership: any thread can acquire or release a resource, at any time.
 
-### [nes::semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore.hpp)
+### [nes::semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore)
 
 `nes::semaphore` is the default semaphore implementation. A resource of `nes::semaphore` can be acquired or release. You can also try to acquire a resource, in order to prevent the calling thread from waiting if no resource is available.
 
-### [nes::timed_semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore.hpp)
+### [nes::timed_semaphore](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore)
 
 `nes::timed_semaphore` provide the same interface as `nes::semaphore`, plus two functions. One of them tries to acquire a resource in a certain delay, when the other tries to acquire it until a specific time point is reached.
 
