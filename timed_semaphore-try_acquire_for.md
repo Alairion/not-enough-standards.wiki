@@ -3,7 +3,7 @@
 ## Functions
 
 ```cpp
-    template<class Rep, class Period>
+    template<typename Rep, typename Period>
 (1) bool try_acquire_for(const std::chrono::duration<Rep, Period>& timeout);
 ```
 
