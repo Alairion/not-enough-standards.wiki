@@ -8,9 +8,13 @@
 
 1. Increments the resource counter.
 
-## Return value
+## Parameters
 
 None.
+
+## Return value
+
+1. None.
 
 ## Exceptions
 
