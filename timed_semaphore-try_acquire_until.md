@@ -9,6 +9,8 @@
 
 1. Checks if a resource is available until a specified time point, and if that is the case decrements the resource counter.
 
+Note: The implementation may not take care of `Clock` adjustment.
+
 ## Parameters
 
 Name | Description
