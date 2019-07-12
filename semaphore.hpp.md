@@ -65,9 +65,9 @@ public:
     void acquire();
     bool try_acquire();
 
-    template<class Rep, class Period>
+    template<typename Rep, typename Period>
     bool try_acquire_for(const std::chrono::duration<Rep, Period>& timeout);
-    template<class Clock, class Duration>
+    template<typename Clock, typename Duration>
     bool try_acquire_until(const std::chrono::time_point<Clock, Duration>& time_point);
 
     void release();
