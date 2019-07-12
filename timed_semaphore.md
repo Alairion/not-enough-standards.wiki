@@ -50,7 +50,7 @@ void another_thread(const std::array<std::uint64_t, 8>& data, nes::timed_semapho
             ++count;
 
         //It is ready, display it
-        std::cout << "Resource acquired after " << count << "tries : " << data[i] << std::endl;
+        std::cout << "Resource acquired after " << count << " tries : " << data[i] << std::endl;
     }
 }
 
