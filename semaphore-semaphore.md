@@ -18,10 +18,6 @@ Name | Description
 -----|-------------
 `initial_count ` | The count of resources available right after construction. The default value is `0`
 
-# Return value
-
-None.
-
 ## Complexity
 
 1. Explicit.
