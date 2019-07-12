@@ -84,6 +84,7 @@ Here is an example in which we have a thread that give resources to another thre
 
 ```cpp
 #include <thread>
+#include <iostream>
 #include <array>
 
 #include <nes/semaphore.hpp>
