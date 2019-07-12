@@ -1,6 +1,6 @@
 # Name
 
-Defined in header [<nes/timed_semaphore.hpp>](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore.hpp)
+Defined in header [<nes/semaphore.hpp>](https://github.com/Alairion/not-enough-standards/wiki/semaphore.hpp)
 
 ```cpp
 class timed_semaphore;
@@ -8,7 +8,7 @@ class timed_semaphore;
 
 ## Description
 
-`nes::timed_semaphore` is a synchronization primitive that use a resource counter. When trying to [`acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-acquire) a resource, the calling thread is blocked until a resource is available. If you don't want to block a thread on [`acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-acquire), then use [`try_acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire) instead. To make a resource available, you have to increment the timed_semaphore counter by calling [`release`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-release).
+`nes::timed_semaphore` is a synchronization primitive that use a resource counter. When trying to [`acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-acquire) a resource, the calling thread is blocked until a resource is available. If you don't want to block a thread on [`acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-acquire), then use [`try_acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire) instead. You may also use [`try_acquire_for`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire_for) or [`try_acquire_until`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire_until) if you want to wait for a specific amount of time or until a time point has been reached, respectively. To make a resource available, you have to increment the timed_semaphore counter by calling [`release`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-release).
 All member functions are thread-safe.
 
 ## Member types
@@ -35,6 +35,7 @@ Function | Description
 
 ```cpp
 #include <thread>
+#include <iostream>
 #include <array>
 
 #include <nes/semaphore.hpp>
@@ -43,10 +44,13 @@ void another_thread(const std::array<std::uint64_t, 8>& data, nes::timed_semapho
 {
     for(std::size_t i{}; i < 8; ++i)
     {
+        std::uint32_t count{};
         //Wait until the next resource is available
-        timed_semaphore.acquire();
+        while(timed_semaphore.try_acquire_for(std::chrono::milliseconds{10}))
+            ++count;
+
         //It is ready, display it
-        std::cout << data[i] << std::endl;
+        std::cout << "Resource acquired after " << count << "tries : " << data[i] << std::endl;
     }
 }
 
@@ -60,6 +64,8 @@ int main()
 
     for(std::size_t i{2}; i < 8; ++i)
     {
+        //Simulate long processing time
+        std::this_thread::sleep_for(std::chrono::milliseconds{250});
         //Compute something
         data[i] = i * i;
         //Increment the resource counter of the timed_semaphore (unlock the other thread only once)
