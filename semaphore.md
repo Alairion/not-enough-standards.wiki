@@ -25,7 +25,7 @@ Function | Description
 [`~semaphore`](https://github.com/Alairion/not-enough-standards/wiki/semaphore-~semaphore) | Destroys the semaphore object
 `operator=` | Deleted
 [`acquire`](https://github.com/Alairion/not-enough-standards/wiki/semaphore-acquire) | Waits until a resource is available, then decrements the resource counter
-[`try_acquire`](https://github.com/Alairion/not-enough-standards/wiki/semaphore-try_acquire) | Check if a resource is available, and if that is the case decrements the resource counter
+[`try_acquire`](https://github.com/Alairion/not-enough-standards/wiki/semaphore-try_acquire) | Checks if a resource is available, and if that is the case decrements the resource counter
 [`release`](https://github.com/Alairion/not-enough-standards/wiki/semaphore-release) | Increments the resource counter
 [`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/semaphore-native_handle) | Returns the underlying, implementation-defined, representation of the semaphore
 
