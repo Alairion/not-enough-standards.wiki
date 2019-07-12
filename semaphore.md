@@ -33,6 +33,7 @@ Function | Description
 
 ```cpp
 #include <thread>
+#include <iostream>
 #include <array>
 
 #include <nes/semaphore.hpp>
