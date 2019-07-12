@@ -10,11 +10,11 @@ Unlike mutexes, semaphores don't have any notion of ownership: any thread can ac
 
 ### [nes::semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore)
 
-`nes::semaphore` is the default semaphore implementation. A resource of `nes::semaphore` can be acquired or release. You can also try to acquire a resource, in order to prevent the calling thread from waiting if no resource is available.
+[`nes::semaphore`](https://github.com/Alairion/not-enough-standards/wiki/semaphore) is the default semaphore implementation. A resource of [`nes::semaphore`](https://github.com/Alairion/not-enough-standards/wiki/semaphore) can be acquired or release. You can also try to acquire a resource, in order to prevent the calling thread from waiting if no resource is available.
 
 ### [nes::timed_semaphore](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore)
 
-`nes::timed_semaphore` provide the same interface as `nes::semaphore`, plus two functions. One of them tries to acquire a resource in a certain delay, when the other tries to acquire it until a specific time point is reached.
+[`nes::timed_semaphore`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore) provide the same interface as [`nes::semaphore`](https://github.com/Alairion/not-enough-standards/wiki/semaphore), plus two functions. One of them tries to acquire a resource in a certain delay, when the other tries to acquire it until a specific time point is reached.
 
 ## Synopsis
 
