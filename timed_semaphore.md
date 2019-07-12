@@ -46,7 +46,7 @@ void another_thread(const std::array<std::uint64_t, 8>& data, nes::timed_semapho
     {
         std::uint32_t count{};
         //Wait until the next resource is available
-        while(timed_semaphore.try_acquire_for(std::chrono::milliseconds{10}))
+        while(!timed_semaphore.try_acquire_for(std::chrono::milliseconds{10}))
             ++count;
 
         //It is ready, display it
