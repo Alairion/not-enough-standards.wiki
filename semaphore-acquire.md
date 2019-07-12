@@ -8,9 +8,13 @@
 
 1. Wait until a resource is available, then decrements the resource counter.
 
-## Return value
+## Parameters
 
 None.
+
+## Return value
+
+1. None.
 
 ## Exceptions
 
