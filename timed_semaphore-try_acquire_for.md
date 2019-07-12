@@ -25,5 +25,5 @@ Name | Description
 
 ## Implementation details
 
-1. On Windows, calls `WaitForSingleObject`
+1. On Windows, calls `WaitForSingleObject`  
 On Posix systems, calls `sem_timedwait`
