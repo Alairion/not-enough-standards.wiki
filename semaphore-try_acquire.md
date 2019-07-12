@@ -6,7 +6,7 @@
 (1) bool try_acquire();
 ```
 
-1. Check if a resource is available, and if that is the case decrements the resource counter.
+1. Checks if a resource is available, and if that is the case decrements the resource counter.
 
 ## Return value
 
