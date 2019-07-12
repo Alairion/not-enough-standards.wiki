@@ -76,3 +76,16 @@ int main()
         thread.join();
 }
 ```
+
+### Output
+
+```cpp
+Resource acquired after 0tries : 0
+Resource acquired after 0tries : 1
+Resource acquired after 24tries : 4
+Resource acquired after 23tries : 9
+Resource acquired after 23tries : 16
+Resource acquired after 23tries : 25
+Resource acquired after 23tries : 36
+Resource acquired after 23tries : 49
+```
