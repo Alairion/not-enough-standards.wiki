@@ -24,6 +24,12 @@ The namespace [`nes::this_process`](https://github.com/Alairion/not-enough-stand
 
 [`nes::this_process`](https://github.com/Alairion/not-enough-standards/wiki/this_process) namespace can be used to get the current process id, the current process working directory, and to modify the current process working directory.
 
+## Header Dependencies
+
+Header | Notes
+-------|------
+[`<nes/pipe.hpp>`](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp)(optional) | If the file [`<nes/pipe.hpp>`](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp) is not present then you can not redirect child processes' standard streams.
+
 ## Synopsis
 
 ```cpp
