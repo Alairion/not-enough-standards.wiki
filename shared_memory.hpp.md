@@ -29,7 +29,7 @@ Smart pointers that represent a mapped region of a shared memory object.
 namespace nes
 {
 
-static constexpr const char* shared_memory_root = /*implementation-defined*/;
+static constexpr const char shared_memory_root[] = /*implementation-defined*/;
 
 enum class shared_memory_options : std::uint32_t
 {
