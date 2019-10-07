@@ -32,7 +32,7 @@ Because they can be shared among multiple processes, named mutexes are *robust*.
 namespace nes
 {
     
-static constexpr const char* named_mutex_root = /*implementation-defined*/;
+static constexpr const char named_mutex_root[] = /*implementation-defined*/;
 
 class named_mutex
 {
