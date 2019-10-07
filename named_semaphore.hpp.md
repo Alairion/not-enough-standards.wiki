@@ -22,7 +22,7 @@ Named semaphores can be shared among multiple processes. A named semaphore is ac
 namespace nes
 {
 
-static constexpr const char* named_semaphore_root = /*implementation_defined*/;
+static constexpr const char named_semaphore_root[] = /*implementation_defined*/;
 
 class named_semaphore
 {
