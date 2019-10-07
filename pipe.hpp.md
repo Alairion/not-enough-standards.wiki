@@ -32,7 +32,7 @@ When an end of a pipe is closed, and the other end is blocked in an operation, t
 namespace nes
 {
 
-static constexpr const char* pipe_root = /*implementation-defined*/;
+static constexpr const char pipe_root[] = /*implementation-defined*/;
 
 template<typename CharT, typename Traits = std::char_traits<CharT>>
 class basic_pipe_streambuf : public std::basic_streambuf<CharT, Traits>
