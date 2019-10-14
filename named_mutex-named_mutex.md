@@ -30,7 +30,7 @@ Name | Description
 
 ## Exceptions
 
-1. May throw a `std::runtime_error` if the named mutex object can not be created or opened.
+1. Throws a `std::runtime_error` if the named mutex object can not be created or opened.
 2. Deleted.
 3. Deleted.
 
