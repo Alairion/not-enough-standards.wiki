@@ -37,4 +37,4 @@ Name | Description
 ## Implementation details
 
 1. On Windows, first tries to create a new named mutex using `CreateMutexW`, and if it already exists opens it with `OpenMutexW`  
-On Posix systems, allocates a shared memory object (`shm_open` + `ftruncate`) with the specified name (`named_mutex_root + name`), then construct a process-shared and robust (`PTHREAD_PROCESS_SHARED`, `PTHREAD_MUTEX_ROBUST`) mutex inside the shared memory segment, if not already initialized. 
+On Posix systems, allocates a shared memory object (`shm_open` + `ftruncate`) with the specified name (`named_mutex_root + name`), then construct a process-shared and robust (`PTHREAD_PROCESS_SHARED`, `PTHREAD_MUTEX_ROBUST`) mutex inside the shared memory segment, if not already initialized
