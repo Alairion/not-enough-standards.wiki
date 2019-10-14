@@ -1,6 +1,6 @@
 # nes::timed_named_mutex
 
-Defined in header [<nes/timed_named_mutex.hpp>](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex.hpp)
+Defined in header [<nes/named_mutex.hpp>](https://github.com/Alairion/not-enough-standards/wiki/named_mutex.hpp)
 
 ```cpp
 class timed_named_mutex;
