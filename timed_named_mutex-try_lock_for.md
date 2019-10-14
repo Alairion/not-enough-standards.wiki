@@ -1,4 +1,4 @@
-# [nes::timed_named_mutex](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex)::try_lock_for
+# [nes::timed_named_mutex](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex)::try_lock_until
 
 ## Functions
 
