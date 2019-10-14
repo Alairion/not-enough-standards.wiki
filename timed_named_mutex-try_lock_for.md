@@ -13,7 +13,7 @@
 
 Name | Description
 -----|-------------
-`timeout` | A `std::duration` representing the minimum time to wait for
+`timeout` | A `std::chrono::duration` representing the minimum time to wait for
 
 ## Return value
 
