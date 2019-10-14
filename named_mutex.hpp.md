@@ -8,7 +8,7 @@ Named mutexes are synchronization primitives that can be used to protect shared 
 
 This header provides four types of mutexes: `nes::named_mutex`, `nes::timed_named_mutex`, `nes::recursive_named_mutex`, `nes::recursive_timed_named_mutex`. Those are analogous with standard mutexes: `std::mutex`, `std::timed_mutex`, `std::recursive_mutex`, `std::recursive_timed_mutex`.
 
-Because they can be shared among multiple processes, named mutexes are *robust*. *Robust* means that if the process containing the owning thread terminates, the mutex will be unlocked.
+Because they can be shared among multiple processes, named mutexes are *robust*. *Robust* means that if a process exits (for whatever reason), without unlocking a named mutex, it is automatically unlocked by the operating system.
 
 ### [nes::named_mutex](https://github.com/Alairion/not-enough-standards/wiki/named_mutex.hpp)
 
