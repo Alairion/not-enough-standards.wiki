@@ -40,7 +40,7 @@ public:
     using native_handle_type = /*implementation-defined*/;
 
 public:
-    named_mutex(const std::string& name);
+    explicit named_mutex(const std::string& name);
     ~named_mutex();
 
     named_mutex(const named_mutex&) = delete;
@@ -63,7 +63,7 @@ public:
     using native_handle_type = /*implementation-defined*/;
 
 public:
-    timed_named_mutex(const std::string& name);
+    explicit timed_named_mutex(const std::string& name);
 
     ~timed_named_mutex();
 
@@ -92,7 +92,7 @@ public:
     using native_handle_type = /*implementation-defined*/;
 
 public:
-    recursive_named_mutex(const std::string& name);
+    explicit recursive_named_mutex(const std::string& name);
 
     ~recursive_named_mutex();
 
@@ -116,7 +116,7 @@ public:
     using native_handle_type = /*implementation-defined*/;
 
 public:
-    recursive_timed_named_mutex(const std::string& name);
+    explicit recursive_timed_named_mutex(const std::string& name);
     
     ~recursive_timed_named_mutex();
 
