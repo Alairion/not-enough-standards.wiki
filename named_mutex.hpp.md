@@ -10,19 +10,19 @@ This header provides four types of mutexes: `nes::named_mutex`, `nes::timed_name
 
 Because they can be shared among multiple processes, named mutexes are *robust*. *Robust* means that if a process exits (for whatever reason), without unlocking a named mutex, it is automatically unlocked by the operating system.
 
-### [nes::named_mutex](https://github.com/Alairion/not-enough-standards/wiki/named_mutex.hpp)
+### [nes::named_mutex](https://github.com/Alairion/not-enough-standards/wiki/named_mutex)
 
 `nes::named_mutex` is the default named mutex implementation. It can be locked and unlocked. You can try to lock it in order to prevent the calling thread from waiting if it is already owned by another thread.
 
-### [nes::timed_named_mutex](https://github.com/Alairion/not-enough-standards/wiki/named_mutex.hpp)
+### [nes::timed_named_mutex](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex)
 
 `nes::timed_named_mutex` provide the same interface as `nes::named_mutex`, plus two functions. One of them tries to acquire the ownership in a certain delay, when the other tries to acquire it until a specific time point is reached.
 
-### [nes::recursive_named_mutex](https://github.com/Alairion/not-enough-standards/wiki/named_mutex.hpp)
+### [nes::recursive_named_mutex](https://github.com/Alairion/not-enough-standards/wiki/recursive_named_mutex)
 
 `nes::recursive_named_mutex` is similar to `nes::named_mutex` except that it can be locked recursively by the same thread. The owning thread must unlock the mutex the same count of time it locked it.
 
-### [nes::recursive_timed_named_mutex](https://github.com/Alairion/not-enough-standards/wiki/named_mutex.hpp)
+### [nes::recursive_timed_named_mutex](https://github.com/Alairion/not-enough-standards/wiki/recursive_timed_named_mutex)
 
 `nes::recursive_timed_named_mutex` is similar to `nes::timed_named_mutex` except that it can be locked recursively by the same thread. The owning thread must unlock the mutex the same count of time it locked it.
 
