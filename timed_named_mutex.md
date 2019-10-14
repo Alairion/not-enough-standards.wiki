@@ -42,23 +42,22 @@ Here is an example in which we can see cross-process mutex locking.
 
 ```cpp
 #include <mutex>
-#include <thread>
 
-#include <nes/timed_named_mutex.hpp>
+#include <nes/named_mutex.hpp>
 #include <nes/process.hpp>
 
 int main()
 {
-    //Create a new named mutex
+    //Create a new timed named mutex
     nes::timed_named_mutex mutex{"nes_example_timed_named_mutex"};
-    //Acquire ownership of the new mutex
+    //Lock it
     std::unique_lock lock{mutex};
 
-    //Start the other process
+    //Create a subprocess that also use that mutex
     nes::process other{other_path, nes::process_options::grab_stdout};
 
     //Wait few time before unlocking the mutex
-    std::this_thread::sleep_for(std::chrono::milliseconds{500});
+    std::this_thread::sleep_for(std::chrono::milliseconds{1000});
     lock.unlock();
 
     //Read the entire standard output of the child process. (nes::process_options::grab_stdout must be specified on process creation)
@@ -73,26 +72,27 @@ int main()
 
 ```cpp
 #include <mutex>
-#include <thread>
 #include <iostream>
 
-#include <nes/timed_named_mutex.hpp>
+#include <nes/named_mutex.hpp>
 
 int main()
 {
-    auto tp1 = std::chrono::high_resolution_clock::now();
-
-    //Open the named mutex
+    //Open the mutex
     nes::timed_named_mutex mutex{"nes_example_timed_named_mutex"};
-    std::lock_guard lock{mutex};
+    std::unique_lock lock{mutex, std::defer_lock};
 
-    auto tp2 = std::chrono::high_resolution_clock::now();
-    std::cout << "Gained ownership of the mutex after " << std::chrono::duration_cast<std::chrono::duration<double>>(tp2 - tp1).count() << "s." << std::endl;
+    //Try to lock the mutex with small timeout so we don't block the thread
+    std::uint32_t tries{};
+    while(!lock.try_lock_for(std::chrono::milliseconds{10}))
+        ++tries;
+
+    std::cout << "Gained ownership of the mutex after " << tries << " tries." << std::endl;
 }
 ```
 
 ### Possible output
 
 ```
-Gained ownership of the mutex after 0.494937s.
+Gained ownership of the mutex after 99 tries.
 ```
