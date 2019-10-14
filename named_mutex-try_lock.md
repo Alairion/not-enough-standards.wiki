@@ -16,6 +16,10 @@ None.
 
 1. Returns `true` if the mutex was acquired, `false` otherwise.
 
+## Preconditions
+
+1. The calling thread must not own the mutex.
+
 ## Exceptions
 
 1. Throws a `std::runtime_error` if the lock operation fails.
