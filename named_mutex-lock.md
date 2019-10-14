@@ -18,7 +18,7 @@ None.
 
 ## Exceptions
 
-1. May throw a `std::runtime_error` if the lock operation fails.
+1. Throws a `std::runtime_error` if the lock operation fails.
 
 ## Implementation details
 
