@@ -49,5 +49,5 @@ Name | Description
 
 2. On Windows, the shared memory object is created using `CreateFileMappingW` with an invalid file handle  
 On Posix systems, the shared memory object is created using `shm_open`, followed by a call to `ftruncate`
-3. On Windows, the shared memory object is opened using `OpenFileMappingW`
+3. On Windows, the shared memory object is opened using `OpenFileMappingW`  
 On Posix systems, the shared memory object is opened `shm_open`
