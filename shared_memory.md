@@ -29,7 +29,7 @@ Type | Description
 Function | Description
 ---------|------------
 [`shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-shared_memory) | Create a new, or open an existing, shared memory object
-[`~shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-~shared_memory) | Destroys the shared_memory object
+[`~shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-~shared_memory) | Destroys the shared memory object
 [`operator=`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-operator=) | Assigns the shared memory object
 [`map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | Maps the shared memory object in the process private memory
 [`shared_map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) | Maps the shared memory object in the process private memory
