@@ -14,7 +14,7 @@ class thread_pool;
 
 Type | Description
 -----|------------
-[chain_builder](https://github.com/Alairion/not-enough-standards/wiki/thread_pool) | The type returned by (https://github.com/Alairion/not-enough-standards/wiki/thread_pool-chain)
+[chain_builder](https://github.com/Alairion/not-enough-standards/wiki/thread_pool) | The type returned by [`nes::thread_pool::chain`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-chain)
 
 ## Public Member functions
 
