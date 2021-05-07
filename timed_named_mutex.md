@@ -21,7 +21,7 @@ Type | Description
 
 Function | Description
 ---------|------------
-[`timed_named_mutex`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-timed_named_mutex) | Create a new, or open an existing, named mutex object
+[`timed_named_mutex`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-timed_named_mutex) | Creates a new, or opens an existing, named mutex object
 [`~timed_named_mutex`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-~timed_named_mutex) | Destroys the named mutex object
 `operator=` | Not assignable
 [`lock`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-lock) | Locks the mutex, blocks if the mutex is already locked
