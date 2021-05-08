@@ -1,4 +1,4 @@
-# [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)::~process
+# [nes::process](process)::~process
 
 ## Functions
 

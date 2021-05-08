@@ -1,6 +1,6 @@
 # nes::thread_pool
 
-Defined in header [<nes/thread_pool.hpp>](https://github.com/Alairion/not-enough-standards/wiki/thread_pool.hpp)
+Defined in header [<nes/thread_pool.hpp>](thread_pool.hpp)
 
 ```cpp
 class thread_pool;
@@ -14,14 +14,14 @@ class thread_pool;
 
 Function | Description
 ---------|------------
-[`thread_pool`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-thread_pool) | Creates a new thread pool
-[`~thread_pool`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-~thread_pool) | Destroys the thread pool
+[`thread_pool`](thread_pool-thread_pool) | Creates a new thread pool
+[`~thread_pool`](thread_pool-~thread_pool) | Destroys the thread pool
 `operator=` | Not assignable
-[`execute`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-execute) | Pushes a single task in the thread pool, without returning a future
-[`invoke`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-invoke) | Pushes a single task in the thread pool
-[`push`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-push) | Pushes a task list in the thread pool
-[`wait_idle`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-wait_idle) | Blocks the calling thread until all tasks submitted to the thread pool are done
-[`thread_count`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-thread_count) | Returns the number of threads of the thread pool
+[`execute`](thread_pool-execute) | Pushes a single task in the thread pool, without returning a future
+[`invoke`](thread_pool-invoke) | Pushes a single task in the thread pool
+[`push`](thread_pool-push) | Pushes a task list in the thread pool
+[`wait_idle`](thread_pool-wait_idle) | Blocks the calling thread until all tasks submitted to the thread pool are done
+[`thread_count`](thread_pool-thread_count) | Returns the number of threads of the thread pool
 
 ## Example
 

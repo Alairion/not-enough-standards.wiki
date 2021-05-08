@@ -1,6 +1,6 @@
 # nes::task_result
 
-Defined in header [<nes/thread_pool.hpp>](https://github.com/Alairion/not-enough-standards/wiki/thread_pool.hpp)
+Defined in header [<nes/thread_pool.hpp>](thread_pool.hpp)
 
 ```cpp
 template<typename T>
@@ -9,7 +9,7 @@ class task_result;
 
 ## Description
 
-`nes::task_result` is an unique non-owning reference over a future stored in a [`nes::task_list`](https://github.com/Alairion/not-enough-standards/wiki/task_list).
+`nes::task_result` is an unique non-owning reference over a future stored in a [`nes::task_list`](task_list).
 
 `nes::task_checkpoint` is an alias of `nes::task_result<void>`.
 
@@ -17,9 +17,9 @@ class task_result;
 
 Function | Description
 ---------|------------
-[`task_result`](https://github.com/Alairion/not-enough-standards/wiki/task_result-task_result) | Creates a new task result
-[`~task_result`](https://github.com/Alairion/not-enough-standards/wiki/task_result-~task_result) | Destroys the task result
-[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/task_result-operator=) | Assigns a task result
+[`task_result`](task_result-task_result) | Creates a new task result
+[`~task_result`](task_result-~task_result) | Destroys the task result
+[`operator=`](task_result-operator=) | Assigns a task result
 [`get`](https://en.cppreference.com/w/cpp/thread/future/get) | Waits and returns the result (cppreference.com)
 [`valid`](https://en.cppreference.com/w/cpp/thread/future/valid) | Checks if the future has a shared state (cppreference.com)
 [`wait`](https://en.cppreference.com/w/cpp/thread/future/wait) | Waits for the result to become available (cppreference.com)

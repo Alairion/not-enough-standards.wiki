@@ -1,4 +1,4 @@
-# [nes::this_process](https://github.com/Alairion/not-enough-standards/wiki/this_process)::get_id
+# [nes::this_process](this_process)::get_id
 
 ## Functions
 
@@ -14,7 +14,7 @@ None.
 
 ## Return value
 
-1. Returns a [`nes::process::id`](https://github.com/Alairion/not-enough-standards/wiki/process-id) that is the unique identifier for the current process.
+1. Returns a [`nes::process::id`](process-id) that is the unique identifier for the current process.
 
 ## Exceptions
 

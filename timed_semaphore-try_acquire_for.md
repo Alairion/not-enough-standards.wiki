@@ -1,4 +1,4 @@
-# [nes::timed_semaphore](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore)::try_acquire_for
+# [nes::timed_semaphore](timed_semaphore)::try_acquire_for
 
 ## Functions
 

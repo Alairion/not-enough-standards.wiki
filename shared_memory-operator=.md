@@ -1,4 +1,4 @@
-# [nes::shared_memory](https://github.com/Alairion/not-enough-standards/wiki/shared_memory)::operator=
+# [nes::shared_memory](shared_memory)::operator=
 
 ## Functions
 
@@ -14,7 +14,7 @@
 
 Name | Description
 -----|-------------
-`other` | An instance of [`nes::shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory)
+`other` | An instance of [`nes::shared_memory`](shared_memory)
 
 ## Return value
 

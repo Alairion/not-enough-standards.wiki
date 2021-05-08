@@ -1,6 +1,6 @@
 # nes::process
 
-Defined in header [<nes/process.hpp>](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)
+Defined in header [<nes/process.hpp>](process.hpp)
 
 ```cpp
 class process;
@@ -10,7 +10,7 @@ class process;
 
 `nes::process` represents a process within the system. This class is used in order to create child processes.
 
-To create a child process you have to give its path to the `nes::process`'s constructor. You can give arguments to the created process, and also set a specific working directory for it. There are also additional options represented by [`nes::process_options`](https://github.com/Alairion/not-enough-standards/wiki/process.hpp) enum.
+To create a child process you have to give its path to the `nes::process`'s constructor. You can give arguments to the created process, and also set a specific working directory for it. There are also additional options represented by [`nes::process_options`](process.hpp) enum.
 
 Once launched, a process represented by `nes::process` must be joined, detached or killed before the destruction of the `nes::process` instance. 
 
@@ -20,26 +20,26 @@ Type | Description
 -----|------------
 `native_handle_type` | The underlying, implementation-defined, representation of a process
 `return_code_type` | An integral type representing the return code of a process
-[`id`](https://github.com/Alairion/not-enough-standards/wiki/process-id) | A trivially copyable type that is a unique identifier for a process
+[`id`](process-id) | A trivially copyable type that is a unique identifier for a process
 
 ## Public Member functions
 
 Function | Description
 ---------|------------
-[`process`](https://github.com/Alairion/not-enough-standards/wiki/process-process) | Constructs the process object
-[`~process`](https://github.com/Alairion/not-enough-standards/wiki/process-~process) | Destroys the process object
-[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/process-operator=) | Assigns a new handle to the process object
-[`join`](https://github.com/Alairion/not-enough-standards/wiki/process-join) | Waits for process termination
-[`joinable`](https://github.com/Alairion/not-enough-standards/wiki/process-joinable) | Checks if the process is joinable
-[`active`](https://github.com/Alairion/not-enough-standards/wiki/process-active) | Checks if the process is still running (a non-active process can be joinable)
-[`detach`](https://github.com/Alairion/not-enough-standards/wiki/process-detach) | Permits the process to execute independently from the process instance
-[`kill`](https://github.com/Alairion/not-enough-standards/wiki/process-kill) | Forces the process to end
-[`return_code`](https://github.com/Alairion/not-enough-standards/wiki/process-return_code) | Returns the return code of the process after a call to [`join`](https://github.com/Alairion/not-enough-standards/wiki/process-join) or [`kill`](https://github.com/Alairion/not-enough-standards/wiki/process-kill)
-[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/process-native_handle) | Returns the underlying, implementation-defined, representation of the process
-[`get_id`](https://github.com/Alairion/not-enough-standards/wiki/process-get_id) | Returns the unique identifier for the process
-[`stdin_stream`](https://github.com/Alairion/not-enough-standards/wiki/process-std_stream) | Returns the pipe linked to the process's standard input
-[`stdout_stream`](https://github.com/Alairion/not-enough-standards/wiki/process-std_stream) | Returns the pipe linked to the process's standard output
-[`stderr_stream`](https://github.com/Alairion/not-enough-standards/wiki/process-std_stream) | Returns the pipe linked to the process's standard error
+[`process`](process-process) | Constructs the process object
+[`~process`](process-~process) | Destroys the process object
+[`operator=`](process-operator=) | Assigns a new handle to the process object
+[`join`](process-join) | Waits for process termination
+[`joinable`](process-joinable) | Checks if the process is joinable
+[`active`](process-active) | Checks if the process is still running (a non-active process can be joinable)
+[`detach`](process-detach) | Permits the process to execute independently from the process instance
+[`kill`](process-kill) | Forces the process to end
+[`return_code`](process-return_code) | Returns the return code of the process after a call to [`join`](process-join) or [`kill`](process-kill)
+[`native_handle`](process-native_handle) | Returns the underlying, implementation-defined, representation of the process
+[`get_id`](process-get_id) | Returns the unique identifier for the process
+[`stdin_stream`](process-std_stream) | Returns the pipe linked to the process's standard input
+[`stdout_stream`](process-std_stream) | Returns the pipe linked to the process's standard output
+[`stderr_stream`](process-std_stream) | Returns the pipe linked to the process's standard error
 
 ## Example
 

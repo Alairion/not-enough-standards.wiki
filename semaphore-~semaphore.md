@@ -1,4 +1,4 @@
-# [nes::semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore)::~semaphore
+# [nes::semaphore](semaphore)::~semaphore
 
 ## Functions
 

@@ -1,6 +1,6 @@
 # Name
 
-Defined in header [<nes/semaphore.hpp>](https://github.com/Alairion/not-enough-standards/wiki/semaphore.hpp)
+Defined in header [<nes/semaphore.hpp>](semaphore.hpp)
 
 ```cpp
 class timed_semaphore;
@@ -8,7 +8,7 @@ class timed_semaphore;
 
 ## Description
 
-`nes::timed_semaphore` is a synchronization primitive that use a resource counter. When trying to [`acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-acquire) a resource, the calling thread is blocked until a resource is available. If you don't want to block a thread on [`acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-acquire), then use [`try_acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire) instead. You may also use [`try_acquire_for`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire_for) or [`try_acquire_until`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire_until) if you want to wait for a specific amount of time or until a time point has been reached, respectively. To make a resource available, you have to increment the timed_semaphore counter by calling [`release`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-release).
+`nes::timed_semaphore` is a synchronization primitive that use a resource counter. When trying to [`acquire`](timed_semaphore-acquire) a resource, the calling thread is blocked until a resource is available. If you don't want to block a thread on [`acquire`](timed_semaphore-acquire), then use [`try_acquire`](timed_semaphore-try_acquire) instead. You may also use [`try_acquire_for`](timed_semaphore-try_acquire_for) or [`try_acquire_until`](timed_semaphore-try_acquire_until) if you want to wait for a specific amount of time or until a time point has been reached, respectively. To make a resource available, you have to increment the timed_semaphore counter by calling [`release`](timed_semaphore-release).
 All member functions are thread-safe.
 
 ## Member types
@@ -21,15 +21,15 @@ Type | Description
 
 Function | Description
 ---------|------------
-[`timed_semaphore`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-timed_semaphore) | Constructs the timed_semaphore object
-[`~timed_semaphore`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-~timed_semaphore) | Destroys the timed_semaphore object
+[`timed_semaphore`](timed_semaphore-timed_semaphore) | Constructs the timed_semaphore object
+[`~timed_semaphore`](timed_semaphore-~timed_semaphore) | Destroys the timed_semaphore object
 `operator=` | Deleted
-[`acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-acquire) | Waits until a resource is available, then decrements the resource counter
-[`try_acquire`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire) | Checks if a resource is available, and if that is the case decrements the resource counter
-[`try_acquire_for`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire_for) | Checks if a resource is available within a certain delay, and if that is the case decrements the resource counter
-[`try_acquire_until`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-try_acquire_until) | Checks if a resource is available until a specified time point, and if that is the case decrements the resource counter
-[`release`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-release) | Increments the resource counter
-[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore-native_handle) | Returns the underlying, implementation-defined, representation of the timed_semaphore
+[`acquire`](timed_semaphore-acquire) | Waits until a resource is available, then decrements the resource counter
+[`try_acquire`](timed_semaphore-try_acquire) | Checks if a resource is available, and if that is the case decrements the resource counter
+[`try_acquire_for`](timed_semaphore-try_acquire_for) | Checks if a resource is available within a certain delay, and if that is the case decrements the resource counter
+[`try_acquire_until`](timed_semaphore-try_acquire_until) | Checks if a resource is available until a specified time point, and if that is the case decrements the resource counter
+[`release`](timed_semaphore-release) | Increments the resource counter
+[`native_handle`](timed_semaphore-native_handle) | Returns the underlying, implementation-defined, representation of the timed_semaphore
 
 ## Example
 

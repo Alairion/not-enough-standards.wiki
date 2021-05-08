@@ -1,6 +1,6 @@
 # nes::shared_library
 
-Defined in header [<nes/shared_library.hpp>](https://github.com/Alairion/not-enough-standards/wiki/shared_library.hpp)
+Defined in header [<nes/shared_library.hpp>](shared_library.hpp)
 
 ```cpp
 class shared_library;
@@ -22,11 +22,11 @@ Type | Description
 
 Function | Description
 ---------|------------
-[`shared_library`](https://github.com/Alairion/not-enough-standards/wiki/shared_library-shared_library) | Constructs the shared library object
-[`~shared_library`](https://github.com/Alairion/not-enough-standards/wiki/shared_library-~shared_library) | Destroys the shared library object
-[`operator=`](https://github.com/Alairion/not-enough-standards/wiki/shared_library-operator=) | Assigns a new handle to the shared library object
-[`load`](https://github.com/Alairion/not-enough-standards/wiki/shared_library-load) | Returns a pointer to a function within the shared library
-[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/shared_library-native_handle) | Returns the underlying, implementation-defined, representation of a shared library
+[`shared_library`](shared_library-shared_library) | Constructs the shared library object
+[`~shared_library`](shared_library-~shared_library) | Destroys the shared library object
+[`operator=`](shared_library-operator=) | Assigns a new handle to the shared library object
+[`load`](shared_library-load) | Returns a pointer to a function within the shared library
+[`native_handle`](shared_library-native_handle) | Returns the underlying, implementation-defined, representation of a shared library
 
 ## Example
 

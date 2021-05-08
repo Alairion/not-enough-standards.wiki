@@ -1,6 +1,6 @@
 # Name
 
-Defined in header [<nes/shared_memory.hpp>](https://github.com/Alairion/not-enough-standards/wiki/shared_memory)
+Defined in header [<nes/shared_memory.hpp>](shared_memory)
 
 ```cpp
 enum class shared_memory_options : std::uint32_t
@@ -12,7 +12,7 @@ enum class shared_memory_options : std::uint32_t
 
 ## Description
 
-`nes::shared_memory_options` is an enumeration that defines additional flags that can be given to [`nes::shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory)'s constructor or to [`nes::shared_memory::map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) function.
+`nes::shared_memory_options` is an enumeration that defines additional flags that can be given to [`nes::shared_memory`](shared_memory)'s constructor or to [`nes::shared_memory::map`](shared_memory-map) function.
 
 
 ## Values
@@ -20,7 +20,7 @@ enum class shared_memory_options : std::uint32_t
 Name | Description
 -----|------------
 `none` | No additional parameters, i.e. does nothing
-`constant` | A [`nes::shared_memory`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory) opened with this flag can only be mapped for read-only access. A call to [`nes::shared_memory::map`](https://github.com/Alairion/not-enough-standards/wiki/shared_memory-map) with this flag will create a read-only map
+`constant` | A [`nes::shared_memory`](shared_memory) opened with this flag can only be mapped for read-only access. A call to [`nes::shared_memory::map`](shared_memory-map) with this flag will create a read-only map
 
 ## Example
 

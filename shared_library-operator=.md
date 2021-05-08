@@ -1,4 +1,4 @@
-# [nes::shared_library](https://github.com/Alairion/not-enough-standards/wiki/shared_library)::operator=
+# [nes::shared_library](shared_library)::operator=
 
 ## Functions
 
@@ -14,7 +14,7 @@
 
 Name | Description
 -----|-------------
-`other` | An instance of [`nes::shared_library`](https://github.com/Alairion/not-enough-standards/wiki/shared_library)
+`other` | An instance of [`nes::shared_library`](shared_library)
 
 ## Return value
 

@@ -1,4 +1,4 @@
-# [nes::shared_library](https://github.com/Alairion/not-enough-standards/wiki/shared_library)::shared_library
+# [nes::shared_library](shared_library)::shared_library
 
 ## Functions
 
@@ -10,7 +10,7 @@
 (5) shared_library(shared_library&& other) noexcept;
 ```
 
-1. Constructs an empty shared library. A default constructed shared library does not represent any object. You must not call [`load`](https://github.com/Alairion/not-enough-standards/wiki/shared_library-load) on it.  
+1. Constructs an empty shared library. A default constructed shared library does not represent any object. You must not call [`load`](shared_library-load) on it.  
 2. Constructs a shared library that represents the calling binary. It allows you to dynamically access functions within you executable or your shared library using a literal identifier.  
 For executable files, you will probably need to change some linker setting in order to export functions' symbols correctly.
 3. Constructs a shared library that represents the specified binary.

@@ -1,6 +1,6 @@
 # Name
 
-Defined in header [<nes/process.hpp>](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)
+Defined in header [<nes/process.hpp>](process.hpp)
 
 ```cpp
 namespace this_process{}
@@ -14,9 +14,9 @@ namespace this_process{}
 
 Function | Description
 ---------|------------
-[`get_id`](https://github.com/Alairion/not-enough-standards/wiki/this_process-get_id) | Returns the current process's id
-[`working_directory`](https://github.com/Alairion/not-enough-standards/wiki/this_process-working_directory) | Returns the current process's working directory 
-[`change_working_directory`](https://github.com/Alairion/not-enough-standards/wiki/this_process-change_working_directory) | Changes the current process's working directory 
+[`get_id`](this_process-get_id) | Returns the current process's id
+[`working_directory`](this_process-working_directory) | Returns the current process's working directory 
+[`change_working_directory`](this_process-change_working_directory) | Changes the current process's working directory 
 
 ## Example
 

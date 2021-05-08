@@ -4,34 +4,34 @@ Not Enough Standards' thread pool utilities are defined in header <nes/thread_po
 
 ## Description
 
-Thread pool is a common pattern that aims to provides efficient multithreaded workloads. There are many implementations available, but each of them are slightly different in terms of performance and functionalities.
+Thread pool is a common pattern that aims to provides efficient multithreaded workloads. There are many implementations available, but each of them are slightly different in terms of performance and functionalities.  
 This implementation aims to provide an intuitive way to manage workloads synchronisation, while maximizing parallelism. The task lists are inspired by modern GPU APIs, such as Vulkan, so if you know how to use these APIs, you will  easily understand how to use this thread pool implementation.  
 
 How to:
-First you create a [`nes::thread_pool`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool), you can specify the amount of thread you need, or let the by default value of  [`std::thread::hardware_concurrency()`](https://en.cppreference.com/w/cpp/thread/thread/hardware_concurrency) or 8 if [`std::thread::hardware_concurrency()`](https://en.cppreference.com/w/cpp/thread/thread/hardware_concurrency) is unavailable.
-Then you can start submitting work to the pool, either with [nes::thread_pool::execute](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-execute) and [nes::thread_pool::invoke](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-invoke) for single work, or you can use task lists.
-To use task lists you need a [`nes::task_builder`](https://github.com/Alairion/not-enough-standards/wiki/task_builder). Once you have a [`nes::task_builder`](https://github.com/Alairion/not-enough-standards/wiki/task_builder) you can record your task list, and then build a [`nes::task_list`](https://github.com/Alairion/not-enough-standards/wiki/task_list).
+First you create a [`nes::thread_pool`](thread_pool), you can specify the amount of thread you need, or let the by default value of  [`std::thread::hardware_concurrency()`](https://en.cppreference.com/w/cpp/thread/thread/hardware_concurrency) or 8 if [`std::thread::hardware_concurrency()`](https://en.cppreference.com/w/cpp/thread/thread/hardware_concurrency) is unavailable.  
+Then you can start submitting work to the pool, either with [nes::thread_pool::execute](thread_pool-execute) and [nes::thread_pool::invoke](thread_pool-invoke) for single work, or you can use task lists.
+To use task lists you need a [`nes::task_builder`](task_builder). Once you have a [`nes::task_builder`](task_builder) you can record your task list, and then build a [`nes::task_list`](task_list).  
 Your task list can then be submitted to your thread pool. You can optionally get the future returned by the thread pool to get back your task list and reuse it as well as knowing when its execution is done.
 
-### [nes::thread_pool](https://github.com/Alairion/not-enough-standards/wiki/thread_pool)
+### [nes::thread_pool](thread_pool)
 
-[`nes::thread_pool`](https://github.com/Alairion/not-enough-standards/wiki/thread_pool) is the main class of this header. A thread pool manage a user-defined amount of worker threads that will execute batches, either pushed direcly to it or pushed through a task list.
+[`nes::thread_pool`](thread_pool) is the main class of this header. A thread pool manage a user-defined amount of worker threads that will execute batches, either pushed direcly to it or pushed through a task list.
 
-### [nes::task_builder](https://github.com/Alairion/not-enough-standards/wiki/task_builder)
+### [nes::task_builder](task_builder)
 
-[`nes::task_builder`](https://github.com/Alairion/not-enough-standards/wiki/task_builder) is the class that generates task lists.
+[`nes::task_builder`](task_builder) is the class that generates task lists.
 
-### [nes::task_result](https://github.com/Alairion/not-enough-standards/wiki/task_result)
+### [nes::task_result](task_result)
 
-[`nes::task_result`](https://github.com/Alairion/not-enough-standards/wiki/task_result) is a class used to get the result of an invoke, or manipulate barriers and checkpoints. `nes::task_checkpoint` is an alias of `nes::task_result<void>`.
+[`nes::task_result`](task_result) is a class used to get the result of an invoke, or manipulate barriers and checkpoints. `nes::task_checkpoint` is an alias of `nes::task_result<void>`.
 
-### [nes::task_fence](https://github.com/Alairion/not-enough-standards/wiki/task_fence)
+### [nes::task_fence](task_fence)
 
-[`nes::task_fence`](https://github.com/Alairion/not-enough-standards/wiki/task_fence) is a class used to put fine-grained synchronization between a [`nes::task_list`](https://github.com/Alairion/not-enough-standards/wiki/task_list) and any other point in the program.
+[`nes::task_fence`](task_fence) is a class used to put fine-grained synchronization between a [`nes::task_list`](task_list) and any other point in the program.
 
-### [nes::task_list](https://github.com/Alairion/not-enough-standards/wiki/task_list)
+### [nes::task_list](task_list)
 
-[`nes::task_list`](https://github.com/Alairion/not-enough-standards/wiki/task_list) is an opaque class that store everything related to a task list. Tasks lists are reusable: a thread pool takes ownership of the task list when pushed in, and give it back to the user once its job is done through the future returned by [nes::thread_pool::push](https://github.com/Alairion/not-enough-standards/wiki/thread_pool-push).
+[`nes::task_list`](task_list) is an opaque class that store everything related to a task list. Tasks lists are reusable: a thread pool takes ownership of the task list when pushed in, and give it back to the user once its job is done through the future returned by [nes::thread_pool::push](thread_pool-push).
 
 ## Synopsis
 
@@ -52,7 +52,7 @@ public:
 
     T get();
 
-    bool valid() const;
+    bool valid() const noexcept;
 
     void wait() const;
     template<class Rep, class Period>

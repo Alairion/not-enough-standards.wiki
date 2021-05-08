@@ -1,4 +1,4 @@
-# [nes::semaphore](https://github.com/Alairion/not-enough-standards/wiki/semaphore)::try_acquire
+# [nes::semaphore](semaphore)::try_acquire
 
 ## Functions
 

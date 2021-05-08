@@ -1,6 +1,6 @@
 # nes::named_mutex
 
-Defined in header [<nes/named_mutex.hpp>](https://github.com/Alairion/not-enough-standards/wiki/named_mutex.hpp)
+Defined in header [<nes/named_mutex.hpp>](named_mutex.hpp)
 
 ```cpp
 class named_mutex;
@@ -21,13 +21,13 @@ Type | Description
 
 Function | Description
 ---------|------------
-[`named_mutex`](https://github.com/Alairion/not-enough-standards/wiki/named_mutex-named_mutex) | Create a new, or open an existing, named mutex object
-[`~named_mutex`](https://github.com/Alairion/not-enough-standards/wiki/named_mutex-~named_mutex) | Destroys the named mutex object
+[`named_mutex`](named_mutex-named_mutex) | Create a new, or open an existing, named mutex object
+[`~named_mutex`](named_mutex-~named_mutex) | Destroys the named mutex object
 `operator=` | Not assignable
-[`lock`](https://github.com/Alairion/not-enough-standards/wiki/named_mutex-lock) | Locks the mutex, blocks if the mutex is already locked
-[`try_lock`](https://github.com/Alairion/not-enough-standards/wiki/named_mutex-try_lock) | Locks the mutex
-[`unlock`](https://github.com/Alairion/not-enough-standards/wiki/named_mutex-unlock) | Unlocks the mutex
-[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/named_mutex-native_handle) | Returns the underlying, implementation-defined, representation of a named mutex
+[`lock`](named_mutex-lock) | Locks the mutex, blocks if the mutex is already locked
+[`try_lock`](named_mutex-try_lock) | Locks the mutex
+[`unlock`](named_mutex-unlock) | Unlocks the mutex
+[`native_handle`](named_mutex-native_handle) | Returns the underlying, implementation-defined, representation of a named mutex
 
 ## Example
 

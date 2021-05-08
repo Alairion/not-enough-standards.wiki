@@ -1,6 +1,6 @@
 # nes::timed_named_mutex
 
-Defined in header [<nes/named_mutex.hpp>](https://github.com/Alairion/not-enough-standards/wiki/named_mutex.hpp)
+Defined in header [<nes/named_mutex.hpp>](named_mutex.hpp)
 
 ```cpp
 class timed_named_mutex;
@@ -21,15 +21,15 @@ Type | Description
 
 Function | Description
 ---------|------------
-[`timed_named_mutex`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-timed_named_mutex) | Creates a new, or opens an existing, named mutex object
-[`~timed_named_mutex`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-~timed_named_mutex) | Destroys the named mutex object
+[`timed_named_mutex`](timed_named_mutex-timed_named_mutex) | Creates a new, or opens an existing, named mutex object
+[`~timed_named_mutex`](timed_named_mutex-~timed_named_mutex) | Destroys the named mutex object
 `operator=` | Not assignable
-[`lock`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-lock) | Locks the mutex, blocks if the mutex is already locked
-[`try_lock`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-try_lock) | Locks the mutex
-[`try_lock_for`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-try_lock_for) | Tries to lock the mutex for a specified time
-[`try_lock_until`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-try_lock_until) | Tries to lock the mutex until a specified time point is reached
-[`unlock`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-unlock) | Unlocks the mutex
-[`native_handle`](https://github.com/Alairion/not-enough-standards/wiki/timed_named_mutex-native_handle) | Returns the underlying, implementation-defined, representation of a named mutex
+[`lock`](timed_named_mutex-lock) | Locks the mutex, blocks if the mutex is already locked
+[`try_lock`](timed_named_mutex-try_lock) | Locks the mutex
+[`try_lock_for`](timed_named_mutex-try_lock_for) | Tries to lock the mutex for a specified time
+[`try_lock_until`](timed_named_mutex-try_lock_until) | Tries to lock the mutex until a specified time point is reached
+[`unlock`](timed_named_mutex-unlock) | Unlocks the mutex
+[`native_handle`](timed_named_mutex-native_handle) | Returns the underlying, implementation-defined, representation of a named mutex
 
 ## Example
 

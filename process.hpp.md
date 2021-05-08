@@ -5,30 +5,30 @@ Not Enough Standards' process management utilities are defined in header <nes/pr
 ## Description
 
 This header contains everything you need in order to create and manage child processes, and also get and set informations of the current process.  
-The class [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process) is used to create child processes.  
-The namespace [`nes::this_process`](https://github.com/Alairion/not-enough-standards/wiki/this_process) is used to get informations or modify the current process.
+The class [`nes::process`](process) is used to create child processes.  
+The namespace [`nes::this_process`](this_process) is used to get informations or modify the current process.
 
-### [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)
+### [nes::process](process)
 
-[`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process) is the main class of this header. On construction, this class create a child process that can be detached, waited or killed. The behaviour and interface of this class is similar to [`std::thread`](https://en.cppreference.com/w/cpp/thread/thread), so if you are used to use [`std::thread`](https://en.cppreference.com/w/cpp/thread/thread) you won't get any trouble using [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process).
+[`nes::process`](process) is the main class of this header. On construction, this class create a child process that can be detached, waited or killed. The behaviour and interface of this class is similar to [`std::thread`](https://en.cppreference.com/w/cpp/thread/thread), so if you are used to use [`std::thread`](https://en.cppreference.com/w/cpp/thread/thread) you won't get any trouble using [`nes::process`](process).
 
-### [nes::process::id](https://github.com/Alairion/not-enough-standards/wiki/process-id)
+### [nes::process::id](process-id)
 
-[`nes::process::id`](https://github.com/Alairion/not-enough-standards/wiki/process-id) is a [trivially copyable type](https://en.cppreference.com/w/cpp/named_req/TriviallyCopyable) that serves as a unique identifier of a process within the system.
+[`nes::process::id`](process-id) is a [trivially copyable type](https://en.cppreference.com/w/cpp/named_req/TriviallyCopyable) that serves as a unique identifier of a process within the system.
 
-### [nes::process_options](https://github.com/Alairion/not-enough-standards/wiki/process_options)
+### [nes::process_options](process_options)
 
-[`nes::process_options`](https://github.com/Alairion/not-enough-standards/wiki/process_options) is a [bitmask type](https://en.cppreference.com/w/cpp/named_req/BitmaskType) that specifies additional options for [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process).
+[`nes::process_options`](process_options) is a [bitmask type](https://en.cppreference.com/w/cpp/named_req/BitmaskType) that specifies additional options for [`nes::process`](process).
 
-### [nes::this_process](https://github.com/Alairion/not-enough-standards/wiki/this_process)
+### [nes::this_process](this_process)
 
-[`nes::this_process`](https://github.com/Alairion/not-enough-standards/wiki/this_process) namespace can be used to get the current process id, the current process working directory, and to modify the current process working directory.
+[`nes::this_process`](this_process) namespace can be used to get the current process id, the current process working directory, and to modify the current process working directory.
 
 ## Header Dependencies
 
 Header | Notes
 -------|------
-[`<nes/pipe.hpp>`](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp)(optional) | If the file [`<nes/pipe.hpp>`](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp) is not present then you can not redirect child processes' standard streams.
+[`<nes/pipe.hpp>`](pipe.hpp)(optional) | If the file [`<nes/pipe.hpp>`](pipe.hpp) is not present then you can not redirect child processes' standard streams.
 
 ## Synopsis
 

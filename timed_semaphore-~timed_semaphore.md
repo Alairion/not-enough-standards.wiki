@@ -1,4 +1,4 @@
-# [nes::timed_semaphore](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore)::~timed_semaphore
+# [nes::timed_semaphore](timed_semaphore)::~timed_semaphore
 
 ## Functions
 

@@ -1,4 +1,4 @@
-# [nes::timed_semaphore ](https://github.com/Alairion/not-enough-standards/wiki/timed_semaphore )::native_handle
+# [nes::timed_semaphore ](timed_semaphore )::native_handle
 
 ## Functions
 

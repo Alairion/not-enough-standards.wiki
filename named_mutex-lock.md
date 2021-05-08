@@ -1,4 +1,4 @@
-# [nes::named_mutex](https://github.com/Alairion/not-enough-standards/wiki/named_mutex)::lock
+# [nes::named_mutex](named_mutex)::lock
 
 ## Functions
 

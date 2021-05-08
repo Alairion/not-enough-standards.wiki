@@ -1,4 +1,4 @@
-# [nes::this_process](https://github.com/Alairion/not-enough-standards/wiki/)::change_working_directory
+# [nes::this_process]()::change_working_directory
 
 ## Functions
 

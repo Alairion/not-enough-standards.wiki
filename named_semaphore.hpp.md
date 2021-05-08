@@ -8,11 +8,11 @@ Named semaphores are synchronization primitives that use a resource counter. Whe
 
 Named semaphores can be shared among multiple processes. A named semaphore is accessed using its name. On construction, it will create a new, or open an existing, named semaphore.
 
-### [nes::named_semaphore](https://github.com/Alairion/not-enough-standards/wiki/named_semaphore.hpp)
+### [nes::named_semaphore](named_semaphore.hpp)
 
 `nes::named_semaphore` is the default named semaphore implementation. A resource of `nes::semaphore` can be acquired or release. You can also try to acquire a resource, in order to prevent the calling thread from waiting if no resource is available.
 
-### [nes::timed_named_semaphore](https://github.com/Alairion/not-enough-standards/wiki/named_semaphore.hpp)
+### [nes::timed_named_semaphore](named_semaphore.hpp)
 
 `nes::timed_named_semaphore` provide the same interface as `nes::named_semaphore`, plus two functions. One of them tries to acquire a resource in a certain delay, when the other tries to acquire it until a specific time point is reached.
 

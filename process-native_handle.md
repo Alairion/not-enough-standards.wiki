@@ -1,4 +1,4 @@
-# [nes::process](https://github.com/Alairion/not-enough-standards/wiki/process)::native_handle
+# [nes::process](process)::native_handle
 
 ## Functions
 

@@ -1,6 +1,6 @@
 # nes::process_options
 
-Defined in header [<nes/process.hpp>](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)
+Defined in header [<nes/process.hpp>](process.hpp)
 
 ```cpp
 enum class process_options : std::uint32_t
@@ -16,19 +16,19 @@ enum class process_options : std::uint32_t
 
 ## Description
 
-`nes::process_options` is an enumeration that defines additional flags that can be given to [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process)'s constructor.  
+`nes::process_options` is an enumeration that defines additional flags that can be given to [`nes::process`](process)'s constructor.  
 `nes::process_options` is a [bitmask type](https://en.cppreference.com/w/cpp/named_req/BitmaskType).
 
-`grab_stdout`, `grab_stderr` and `grab_stdin` values are only defined if the file [`"pipe.hpp"`](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp) is present.
+`grab_stdout`, `grab_stderr` and `grab_stdin` values are only defined if the file [`"pipe.hpp"`](pipe.hpp) is present.
 
 ## Values
 
 Name | Description
 -----|------------
 `none` | No additional parameters, i.e. does nothing
-`grab_stdout` | Tells the [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process)'s constructor to redirect (grab) the standard output of the new process. (see [`nes::process::stdout_stream`](https://github.com/Alairion/not-enough-standards/wiki/process-std_stream))
-`grab_stderr` | Tells the [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process)'s constructor to redirect (grab) the standard error of the new process. (see [`nes::process::stderr_stream`](https://github.com/Alairion/not-enough-standards/wiki/process-std_stream))
-`grab_stdin` | Tells the [`nes::process`](https://github.com/Alairion/not-enough-standards/wiki/process)'s constructor to redirect (grab) the standard input of the new process. (see [`nes::process::stdin_stream`](https://github.com/Alairion/not-enough-standards/wiki/process-std_stream))
+`grab_stdout` | Tells the [`nes::process`](process)'s constructor to redirect (grab) the standard output of the new process. (see [`nes::process::stdout_stream`](process-std_stream))
+`grab_stderr` | Tells the [`nes::process`](process)'s constructor to redirect (grab) the standard error of the new process. (see [`nes::process::stderr_stream`](process-std_stream))
+`grab_stdin` | Tells the [`nes::process`](process)'s constructor to redirect (grab) the standard input of the new process. (see [`nes::process::stdin_stream`](process-std_stream))
 
 ## Example
 

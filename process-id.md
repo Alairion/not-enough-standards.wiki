@@ -1,6 +1,6 @@
 # Name
 
-Defined in header [<nes/process.hpp>](https://github.com/Alairion/not-enough-standards/wiki/process.hpp)
+Defined in header [<nes/process.hpp>](process.hpp)
 
 ```cpp
 class process

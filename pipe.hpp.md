@@ -10,19 +10,19 @@ Operations on pipes are blocking: when you try to read some bytes from a pipe, t
 
 When an end of a pipe is closed, and the other end is blocked in an operation, then the other ends operation is cancelled and the stream indicates "end of file".
 
-### [nes::basic_pipe_streambuf](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp)
+### [nes::basic_pipe_streambuf](pipe.hpp)
 
 `nes::basic_pipe_streambuf` derives from `std::basic_streambuf`. It is the raw pipe device. You should use it only to implement specific behaviour on read and write operations. If you just want basic pipes then you should use `nes::basic_pipe_istream` and `nes::basic_pipe_ostream`.
 
-### [nes::basic_pipe_istream](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp)
+### [nes::basic_pipe_istream](pipe.hpp)
 
 `nes::basic_pipe_istream` is a `std::basic_istream` that represents the read end of a pipe. It can open the read end of a named pipe. 
 
-### [nes::basic_pipe_ostream](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp)
+### [nes::basic_pipe_ostream](pipe.hpp)
 
 `nes::basic_pipe_istream` is a `std::basic_ostream` that represents the write end of a pipe. It can open the write end of a named pipe. 
 
-### [nes::make_anonymous_pipe()](https://github.com/Alairion/not-enough-standards/wiki/pipe.hpp)
+### [nes::make_anonymous_pipe()](pipe.hpp)
 
 `nes::make_anonymous_pipe()` create a pair of `nes::basic_pipe_istream` and `nes::basic_pipe_ostream` that are linked together. Anonymous pipes can only be used in the creating process.
 
