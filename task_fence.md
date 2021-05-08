@@ -21,43 +21,48 @@ Function | Description
 
 ## Example
 
-
-
 ### main.cpp
 
 ```cpp
 #include <iostream>
-#include <mutex>
 
 #include <nes/thread_pool.hpp>
 
 int main()
 {
-    std::mutex cout_mutex{};
+    nes::task_builder builder{};
+
+    builder.dispatch(42, 12, 3, [](std::uint32_t x, std::uint32_t y, std::uint32_t z)
+    {
+        //Do something
+    });
+
+    nes::task_fence fence{builder.fence()};      // Will blocks before the execute until we signal it
+
+    builder.execute([]()
+    {
+        //Do something
+    });
+    
     nes::thread_pool thread_pool{};
 
-    thread_pool.execute([&cout_mutex](std::int32_t i)
-    {
-        std::lock_guard lock{cout_mutex};
-        std::cout << "Execute: " << i << std::endl;
-    }, 12);
+    std::cout << "Launching first the work" << std::endl;
 
-    std::future<std::int32_t> future = thread_pool.invoke([&cout_mutex](std::int32_t i)
-    {
-        std::lock_guard lock{cout_mutex};
-        std::cout << "Invoke: " << i << std::endl;
-        return i * 2;
-    }, 42);
+    thread_pool.push(builder.build());
+    
+    std::cout << "Work started" << std::endl;
 
-    std::lock_guard lock{cout_mutex};
-    std::cout << "Invoke result: " << future.get() << std::endl;
+    std::this_thread::sleep_for(std::chrono::milliseconds{500});
+    fence.signal();
+
+    std::cout << "Fence signaled, second task started" << std::endl;
 }
 ```
 
-### Possible output
+### Output
 
 ```
-Execute: 12
-Invoke: 42
-Invoke result: 84
+Launching first the work
+Work started
+Fence signaled, second task started
 ```

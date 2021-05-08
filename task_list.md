@@ -20,8 +20,6 @@ Function | Description
 
 ## Example
 
-
-
 ### main.cpp
 
 ```cpp
@@ -35,9 +33,6 @@ int main()
     {
         //Do something
     });
-
-    nes::task_checkpoint checkpoint{builder.checkpoint()}; // Will be signaled once the dispatch is done
-    nes::task_fence      fence     {builder.fence()};      // Will blocks before the execute until we signal it
 
     builder.execute([]()
     {
