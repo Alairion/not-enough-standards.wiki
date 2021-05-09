@@ -13,8 +13,8 @@
 
 Name | Description
 -----|-------------
-[`func`] | The function to be executed.
-[`args`] | The arguments to be passed to func.
+`func` | The function to be executed.
+`args` | The arguments to be passed to func.
 
 ## Return value
 
