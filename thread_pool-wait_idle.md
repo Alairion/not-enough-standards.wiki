@@ -20,4 +20,4 @@ None.
 
 ## Exceptions
 
-May throw an [`std::system_error`](https://en.cppreference.com/w/cpp/error/system_error)
+May throw a `std::system_error`
