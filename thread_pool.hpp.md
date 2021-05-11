@@ -108,7 +108,7 @@ public:
 
     task_checkpoint barrier();
     [[nodiscard]] task_checkpoint checkpoint();
-    task_fence fence();
+    [[nodiscard]] task_fence fence();
 
     task_list build();
 };
