@@ -14,7 +14,7 @@ None.
 
 ## Return value
 
-1. Returns a [`nes::task_checkpoint`](task_result) that will be set once all tasks before the barrier is done.
+1. Returns a [`nes::task_checkpoint`](task_result) that will be set once all tasks before the barrier are done.
 
 ## Exceptions
 
