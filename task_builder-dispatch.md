@@ -7,7 +7,7 @@
 (1) void dispatch(std::uint32_t x, std::uint32_t y, std::uint32_t z, Func&& func, Args&&... args);
 ```
 
-Pushes one or more tasks in the task list. The function will be called for a total of `x * y * z` calls, each of them will get a unique combination of `x`, `y`, and `z`. This function will generate at most `thread_count` tasks, each one will call the function `(x * y * z) / thread_count`, and `(x * y * z) % thread_count` tasks will call the function one more time. The total amount of calls (`x * y * z`) must not be greater than `2^64 - 1` (18 446 744 073 709 551 615).
+1. Pushes one or more tasks in the task list. The function will be called for a total of `x * y * z` calls, each of them will get a unique combination of `x`, `y`, and `z`. This function will generate at most `thread_count` tasks, each one will call the function `(x * y * z) / thread_count`, and `(x * y * z) % thread_count` tasks will call the function one more time. The total amount of calls (`x * y * z`) must not be greater than `2^64 - 1` (18 446 744 073 709 551 615).
 The function is guaranteed to be called with a specific pattern of `x`, `y` and `z`: after each call `x` will be incremented, when it hits the `x` limit, it will increment `y` and set `x` to `0`. Same goes for `y` and `z`, when `y` hits the `y` limit, it will increment `z` and set `y` to `0`. This may be used to optimize cached accesses of linear arrays.  
 Example for `x == 2`, `y == 2`, `x == 2` and `thread_count == 1`, the calls will be ordered as follows within a single task:  
 
