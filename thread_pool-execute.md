@@ -7,7 +7,7 @@
 (1) void execute(Func&& func, Args&&... args);
 ```
 
-1. Pushes a task in the thread pool, without returning a future (it saves a promise allocation). The return value of the function, if any, will be discarded. Synchronization of execute tasks can be done using user-specific operations inside the function or [`nes::thread_pool::wait_idle`](thread_pool-wait_idle). The function will be called as-if by calling `std::invoke(func, args...);`. The arguments to the thread function are moved or copied by value, if a reference argument needs to be passed to the thread function, it has to be wrapped using [std::\[c\]ref](https://en.cppreference.com/w/cpp/utility/functional/ref), or any other wrapper. 
+1. Pushes a task in the thread pool, without returning a future (it saves a promise allocation). The return value of the function, if any, will be discarded. Synchronization of execute tasks can be done using user-specific operations inside the function or [`nes::thread_pool::wait_idle`](thread_pool-wait_idle). The function will be called as-if by calling `std::invoke(func, args...);`. The arguments to the function are moved or copied by value, if a reference argument needs to be passed, it has to be wrapped using [std::\[c\]ref](https://en.cppreference.com/w/cpp/utility/functional/ref), or any other wrapper. 
 
 ## Parameters
 
