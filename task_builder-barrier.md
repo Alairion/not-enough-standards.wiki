@@ -3,7 +3,7 @@
 ## Functions
 
 ```cpp
-(1) std::task_checkpoint barrier();
+(1) nes::task_checkpoint barrier();
 ```
 
 1. Pushes a barrier in the thread pool. A barrier is a execution dependency between all tasks pushed before it and the tasks pushed after it, i.e. preventing the execution of the tasks pushed after it until all tasks push before it are done. The [`nes::task_checkpoint`](task_result) can be used to know when all tasks before the barrier are done.
