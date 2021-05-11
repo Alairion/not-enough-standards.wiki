@@ -8,7 +8,7 @@ class task_builder;
 
 ## Description
 
-`nes::task_builder`
+`nes::task_builder` is the helper class to generate [`nes::task_list`](task_list). Once built a task list is immutable, but reusable.
 
 ## Public Member functions
 
