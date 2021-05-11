@@ -4,7 +4,7 @@
 
 ```cpp
     template<typename Func, typename... Args>
-(1) std::task_result<std::invoke_result_t<Func, Args...>> invoke(Func&& func, Args&&... args);
+(1) nes::task_result<std::invoke_result_t<Func, Args...>> invoke(Func&& func, Args&&... args);
 ```
 
 1. Pushes a task in the thread pool. The return value of the function will be sent through the returned [`nes::task_result`](task_result). The [`nes::task_result`](task_result) can also be used to know when the task is done. The function may returns `void`. The arguments to the function are moved or copied by value, if a reference argument needs to be passed, it has to be wrapped using [std::\[c\]ref](https://en.cppreference.com/w/cpp/utility/functional/ref), or any other wrapper. 
