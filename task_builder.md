@@ -15,7 +15,7 @@ class task_builder;
 Function | Description
 ---------|------------
 [`task_builder`](task_builder-task_builder) | Creates a new task builder
-[`~task_builder`](task_builder-~task_builder) | Destroys the task builder
+`~task_builder` | Destroys the task builder
 [`operator=`](task_builder-operator=) | Assigns a task builder
 [`execute`](task_builder-execute) | Pushes a single task in the task list, without returning a task result
 [`invoke`](task_builder-invoke) | Pushes a single task in the task list
